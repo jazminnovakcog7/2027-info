@@ -1,6 +1,6 @@
 @charset "UTF-8";
 @import url(font-awesome.min.css);
-@import url("https://fonts.googleapis.com/css?family=Poppins:300,400,500,600,700");
+/* Poppins is loaded with <link> tags in the HTML <head> */
 
 /*
 	Hielo by TEMPLATED
@@ -4356,7 +4356,7 @@ html {
 
 /* Prevent fixed header from covering section headings */
 section[id] {
-	scroll-margin-top: 70px;
+	scroll-margin-top: calc(var(--gc-header-h, 64px) + 1rem);
 }
 
 
@@ -8502,424 +8502,632 @@ section[id] {
 }
 
 
-/* Video Testimonies */
+
+
+/* ========================================
+   VIDEO TESTIMONIES SECTION
+   ======================================== */
 
 .gc-testimony-section {
-	padding: 3rem;
-	background: #faf9fd;
+    padding: 3rem;
+    background: #faf9fd;
 }
 
 
-/* Testimony Header */
+/* ========================================
+   TESTIMONY HEADER
+   ======================================== */
 
 .gc-testimony-heading {
-	margin-bottom: 1.75rem;
+    margin-bottom: 1.75rem;
 }
 
 .gc-testimony-label {
-	margin: 0 0 0.4rem;
-	font-size: 0.72rem;
-	font-weight: 600;
-	letter-spacing: 0.15em;
-	text-transform: uppercase;
-	color: #51369a;
+    margin: 0 0 0.4rem;
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: #51369a;
 }
 
 .gc-testimony-heading h3 {
-	margin: 0;
-	font-size: 1.7rem;
-	font-weight: 500;
-	line-height: 1.3;
-	color: #333333;
+    margin: 0;
+    font-size: 1.7rem;
+    font-weight: 500;
+    line-height: 1.3;
+    color: #333333;
 }
 
+/* Main Section Title */
 
-/* Invitation Card */
-
-.gc-testimony-intro-card {
-	margin-bottom: 2rem;
-	padding: 2rem 2.5rem;
-	background: #ffffff;
-	border: 1px solid #e1ddea;
-	border-radius: 8px;
-}
-
-.gc-testimony-intro-card p {
-	margin: 0 0 1.25rem;
-	font-size: 0.92rem;
-	line-height: 1.8;
-	color: #555555;
-}
-
-.gc-testimony-intro-card p:last-child {
-	margin-bottom: 0;
-}
-
-.gc-testimony-intro-card strong {
-	color: #333333;
-}
-
-
-/* Featured Testimony */
-
-.gc-testimony-feature {
-	display: grid;
-	grid-template-columns: 1.35fr 0.65fr;
-	align-items: center;
-	gap: 2rem;
-	margin-bottom: 2rem;
-	padding: 2rem;
-	background: #ffffff;
-	border: 1px solid #e1ddea;
-	border-radius: 8px;
-}
-
-
-/* Video */
-
-.gc-testimony-video {
-	width: 100%;
-	min-width: 0;
-}
-
-.gc-video-wrapper {
-	position: relative;
-	width: 100%;
-	height: 0;
-	padding-bottom: 56.25%;
-	overflow: hidden;
-	background: #000000;
-	border-radius: 8px;
-	box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
-}
-
-.gc-video-wrapper iframe {
-	position: absolute;
-	top: 0;
-	left: 0;
-	width: 100%;
-	height: 100%;
-	border: 0;
-}
-
-
-/* Video Text */
-
-.gc-testimony-feature-text {
-	min-width: 0;
-}
-
-.gc-feature-label {
-	margin: 0 0 0.6rem;
-	font-size: 0.7rem;
-	font-weight: 600;
-	letter-spacing: 0.12em;
-	text-transform: uppercase;
-	color: #51369a;
-}
-
-.gc-testimony-feature-text h4 {
-	margin: 0 0 1rem;
-	font-size: 1.25rem;
-	font-weight: 500;
-	line-height: 1.4;
-	color: #333333;
-}
-
-.gc-testimony-feature-text p {
-	margin: 0;
-	font-size: 0.88rem;
-	line-height: 1.7;
-	color: #666666;
-}
-
-
-/* How to Submit */
-
-.gc-testimony-submit {
-	padding: 2rem;
-	background: #ffffff;
-	border: 1px solid #e1ddea;
-	border-radius: 8px;
-}
-
-.gc-submit-heading {
-	margin-bottom: 1.75rem;
-}
-
-.gc-submit-heading h4 {
-	margin: 0;
-	font-size: 1.35rem;
-	font-weight: 500;
-	line-height: 1.4;
-	color: #333333;
-}
-
-
-/* Submission Steps */
-
-.gc-submit-grid {
-	display: grid;
-	grid-template-columns: repeat(3, 1fr);
-	gap: 2rem;
-}
-
-.gc-submit-item {
-	display: flex;
-	align-items: flex-start;
-	gap: 1rem;
-	min-width: 0;
-}
-
-.gc-submit-number {
-	display: flex;
-	align-items: center;
-	justify-content: center;
-	flex: 0 0 36px;
-	width: 36px;
-	height: 36px;
-	border-radius: 50%;
-	background: #51369a;
-	color: #ffffff;
-	font-size: 0.8rem;
-	font-weight: 600;
-}
-
-.gc-submit-item > div {
-	min-width: 0;
-}
-
-.gc-submit-item strong {
-	display: block;
-	margin-bottom: 0.4rem;
-	font-size: 0.88rem;
-	line-height: 1.4;
-	color: #333333;
-}
-
-.gc-submit-item p {
-	margin: 0;
-	font-size: 0.8rem;
-	line-height: 1.65;
-	color: #666666;
-}
-
-.gc-submit-item a {
-	color: #51369a;
-	font-weight: 600;
-	word-break: break-word;
-}
-
-
-/* Submission Notice */
-
-.gc-testimony-open {
-	display: flex;
-	align-items: center;
-	justify-content: center;
-	gap: 0.65rem;
-	margin-top: 2rem;
-	padding: 1rem 1.25rem;
-	background: #faf9fd;
-	border: 1px solid #e1ddea;
-	border-left: 4px solid #51369a;
-	border-radius: 6px;
-	color: #51369a;
-	font-size: 0.85rem;
-	font-weight: 600;
-	text-align: center;
-}
-
-.gc-testimony-open-icon {
-	display: flex;
-	align-items: center;
-	justify-content: center;
-	flex: 0 0 24px;
-	width: 24px;
-	height: 24px;
-	border-radius: 50%;
-	background: #51369a;
-	color: #ffffff;
-	font-size: 0.7rem;
-	line-height: 1;
-}
-
-/* Video Testimonies title to  other main section titles */
 .gc-testimony-heading h2 {
+    margin: 0;
     font-size: 2.75rem;
     font-weight: 400;
     line-height: 1.2;
     color: #333333;
+    text-align: center;
+}
+
+/* Share Your Story Label */
+
+.gc-testimony-heading .gc-testimony-label {
+    margin: 0 0 1rem;
+    font-size: 1.1rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: #4C3B93;
+    text-align: center;
+}
+
+
+/* ========================================
+   INVITATION CARD
+   ======================================== */
+
+.gc-testimony-intro-card {
+    margin-bottom: 2rem;
+    padding: 2rem 2.5rem;
+    background: #ffffff;
+    border: 1px solid #e1ddea;
+    border-radius: 8px;
+}
+
+.gc-testimony-intro-card p {
+    margin: 0 0 1.25rem;
+    font-size: 0.92rem;
+    line-height: 1.8;
+    color: #555555;
+}
+
+.gc-testimony-intro-card p:last-child {
+    margin-bottom: 0;
+}
+
+.gc-testimony-intro-card strong {
+    color: #333333;
+}
+
+
+/* ========================================
+   FEATURED TESTIMONY CARD
+   ======================================== */
+
+.gc-testimony-feature {
+    display: grid;
+    grid-template-columns:
+        minmax(0, 1.35fr) minmax(0, 0.65fr);
+    align-items: center;
+    gap: 2rem;
+    margin-bottom: 2rem;
+    padding: 2rem;
+    background: #ffffff;
+    border: 1px solid #e1ddea;
+    border-radius: 8px;
+}
+
+
+/* ========================================
+   VIDEO PLAYER
+   ======================================== */
+
+.gc-testimony-video {
+    width: 100%;
+    min-width: 0;
+}
+
+.gc-video-wrapper {
+    position: relative;
+    width: 100%;
+    height: 0;
+    padding-bottom: 56.25%;
+    overflow: hidden;
+    background: #000000;
+    border-radius: 8px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+}
+
+.gc-video-wrapper iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+
+/* ========================================
+   VIDEO LANGUAGE NOTE
+   ======================================== */
+
+.gc-testimony-video .gc-video-language-note {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 12px 0 0;
+    padding: 0;
+    border: 0;
+    background: transparent;
+}
+
+/* CC Label */
+
+/* CC Caption Icon */
+
+.gc-testimony-video .gc-language-caption {
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 26px;
+    width: 26px;
+    height: 20px;
+    box-sizing: border-box;
     margin: 0;
+    padding: 0;
+    border: 1px solid #888888 !important;
+    border-radius: 3px;
+    background: transparent !important;
+    color: #666666;
+    font-size: 10px !important;
+    font-weight: 700;
+    line-height: 1;
+    letter-spacing: 0;
+    text-transform: none;
+}
+
+/* Language Description */
+
+.gc-testimony-video .gc-language-description {
+    display: inline;
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: #666666;
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 1.5;
+    letter-spacing: normal;
+    text-transform: none;
+}
+
+
+/* ========================================
+   FEATURED TESTIMONY TEXT
+   ======================================== */
+
+.gc-testimony-feature-text {
+    min-width: 0;
+}
+
+.gc-feature-label {
+    margin: 0 0 0.6rem;
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: #51369a;
+}
+
+.gc-testimony-feature-text h4 {
+    margin: 0 0 1rem;
+    font-size: 1.25rem;
+    font-weight: 500;
+    line-height: 1.4;
+    color: #333333;
+}
+
+.gc-testimony-feature-text p {
+    margin: 0;
+    font-size: 0.88rem;
+    line-height: 1.7;
+    color: #666666;
+}
+
+
+/* ========================================
+   HOW TO SUBMIT
+   ======================================== */
+
+.gc-testimony-submit {
+    padding: 2rem;
+    background: #ffffff;
+    border: 1px solid #e1ddea;
+    border-radius: 8px;
+}
+
+.gc-submit-heading {
+    margin-bottom: 1.75rem;
+}
+
+.gc-submit-heading h4 {
+    margin: 0;
+    font-size: 1.35rem;
+    font-weight: 500;
+    line-height: 1.4;
+    color: #333333;
+}
+
+
+/* ========================================
+   SUBMISSION STEPS
+   ======================================== */
+
+.gc-submit-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 2rem;
+}
+
+.gc-submit-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    min-width: 0;
+}
+
+.gc-submit-number {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 36px;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: #51369a;
+    color: #ffffff;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.gc-submit-item > div {
+    min-width: 0;
+}
+
+.gc-submit-item strong {
+    display: block;
+    margin-bottom: 0.4rem;
+    font-size: 0.88rem;
+    line-height: 1.4;
+    color: #333333;
+}
+
+.gc-submit-item p {
+    margin: 0;
+    font-size: 0.8rem;
+    line-height: 1.65;
+    color: #666666;
+}
+
+.gc-submit-item a {
+    color: #51369a;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+
+
+/* ========================================
+   SUBMISSION NOTICE
+   ======================================== */
+
+.gc-testimony-open {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.65rem;
+    margin-top: 2rem;
+    padding: 1rem 1.25rem;
+    background: #faf9fd;
+    border: 1px solid #e1ddea;
+    border-left: 4px solid #51369a;
+    border-radius: 6px;
+    color: #51369a;
+    font-size: 0.85rem;
+    font-weight: 600;
     text-align: center;
 }
 
-/* Share Your Story */
-.gc-testimony-heading .gc-testimony-label {
-    font-size: 1.1rem;
-    font-weight: 700;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
-    color: #4C3B93;
-    margin: 0 0 1rem 0;
-    text-align: center;
-}
-
-/* Make Share Your Story slightly larger */
-.gc-testimony-heading .gc-testimony-label {
-    font-size: 1.1rem;
-    font-weight: 700;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
-    color: #4C3B93;
-    margin: 0 0 1rem 0;
+.gc-testimony-open-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 24px;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background: #51369a;
+    color: #ffffff;
+    font-size: 0.7rem;
+    line-height: 1;
 }
 
 
-/* Tablet */
+/* ========================================
+   TABLET - 980px AND BELOW
+   ======================================== */
 
 @media screen and (max-width: 980px) {
 
-	.gc-promotion-section {
-		padding: 4rem 2rem;
-	}
+    .gc-promotion-section {
+        padding: 4rem 2rem;
+    }
 
-	.gc-testimony-feature {
-		grid-template-columns: 1fr;
-		gap: 1.75rem;
-	}
+    .gc-testimony-feature {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 1.75rem;
+    }
 
-	.gc-submit-grid {
-		grid-template-columns: 1fr;
-		gap: 1.5rem;
-	}
+    .gc-submit-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 1.5rem;
+    }
 
 }
 
 
-/* Mobile */
+/* ========================================
+   MOBILE - 736px AND BELOW
+   ======================================== */
 
 @media screen and (max-width: 736px) {
 
-	.gc-promotion-section {
-		padding: 3.5rem 1.25rem;
-	}
+    /* Promotion Section */
 
-	.gc-promotion-header {
-		margin-bottom: 1.75rem;
-	}
+    .gc-promotion-section {
+        padding: 3.5rem 1.25rem;
+    }
 
-	.gc-promotion-header h2 {
-		font-size: 2rem;
-	}
+    .gc-promotion-header {
+        margin-bottom: 1.75rem;
+    }
 
-	.gc-promotion-content {
-		padding: 2rem 1.5rem;
-	}
+    .gc-promotion-header h2 {
+        font-size: 2rem;
+    }
 
-	.gc-promotion-highlight {
-		padding: 1.35rem 1.5rem;
-	}
+    .gc-promotion-content {
+        padding: 2rem 1.5rem;
+    }
 
-	.gc-testimony-section {
-		padding: 2rem 1.5rem;
-	}
+    .gc-promotion-highlight {
+        padding: 1.35rem 1.5rem;
+    }
 
-	.gc-testimony-heading h3 {
-		font-size: 1.45rem;
-	}
+    /* Testimony Section */
 
-	.gc-testimony-intro-card {
-		padding: 1.5rem;
-	}
+    .gc-testimony-section {
+        padding: 2rem 1.5rem;
+    }
 
-	.gc-testimony-feature {
-		padding: 1.25rem;
-		gap: 1.5rem;
-	}
+    .gc-testimony-heading h2 {
+        font-size: 2rem;
+    }
 
-	.gc-testimony-submit {
-		padding: 1.5rem;
-	}
+    .gc-testimony-heading h3 {
+        font-size: 1.45rem;
+    }
 
-	.gc-submit-grid {
-		gap: 1.5rem;
-	}
+    .gc-testimony-intro-card {
+        padding: 1.5rem;
+    }
 
-	.gc-testimony-open {
-		justify-content: flex-start;
-		text-align: left;
-	}
+    .gc-testimony-feature {
+        grid-template-columns: minmax(0, 1fr);
+        padding: 1.25rem;
+        gap: 1.25rem;
+    }
+
+    /* Video Language Note */
+
+    .gc-testimony-video .gc-video-language-note {
+        gap: 8px;
+    }
+
+    .gc-testimony-video .gc-language-description {
+        font-size: 13px;
+    }
+
+    /* Testimony Text */
+
+    .gc-testimony-feature-text h4 {
+        font-size: 1.15rem;
+    }
+
+    /* Submission */
+
+    .gc-testimony-submit {
+        padding: 1.5rem;
+    }
+
+    .gc-submit-grid {
+        gap: 1.5rem;
+    }
+
+    .gc-testimony-open {
+        justify-content: flex-start;
+        text-align: left;
+    }
 
 }
 
 
-/* Small Mobile */
+/* ========================================
+   SMALL MOBILE - 480px AND BELOW
+   ======================================== */
 
 @media screen and (max-width: 480px) {
 
-	.gc-promotion-section {
-		padding: 3rem 1rem;
-	}
+    /* Promotion Section */
 
-	.gc-promotion-header h2 {
-		font-size: 1.75rem;
-	}
+    .gc-promotion-section {
+        padding: 3rem 1rem;
+    }
 
-	.gc-promotion-content {
-		padding: 1.75rem 1.25rem;
-	}
+    .gc-promotion-header h2 {
+        font-size: 1.75rem;
+    }
 
-	.gc-promotion-highlight {
-		padding: 1.25rem;
-	}
+    .gc-promotion-content {
+        padding: 1.75rem 1.25rem;
+    }
 
-	.gc-testimony-section {
-		padding: 1.75rem 1.25rem;
-	}
+    .gc-promotion-highlight {
+        padding: 1.25rem;
+    }
 
-	.gc-testimony-intro-card {
-		padding: 1.25rem;
-	}
+    /* Testimony Section */
 
-	.gc-testimony-feature {
-		padding: 1rem;
-	}
+    .gc-testimony-section {
+        padding: 1.75rem 1rem;
+    }
 
-	.gc-testimony-submit {
-		padding: 1.25rem;
-	}
+    .gc-testimony-heading h2 {
+        font-size: 1.75rem;
+    }
 
-	.gc-submit-number {
-		flex: 0 0 32px;
-		width: 32px;
-		height: 32px;
-	}
+    .gc-testimony-intro-card {
+        padding: 1.25rem;
+    }
 
-	.gc-testimony-open {
-		padding: 0.9rem 1rem;
-	}
+    .gc-testimony-feature {
+        padding: 1rem;
+    }
+
+    /* Video */
+
+    .gc-video-wrapper {
+        border-radius: 6px;
+    }
+
+    /* Video Language Note */
+
+    .gc-testimony-video .gc-video-language-note {
+        gap: 6px;
+        margin-top: 10px;
+    }
+
+    .gc-testimony-video .gc-language-description {
+        font-size: 12px;
+        line-height: 1.5;
+    }
+
+    /* Testimony Text */
+
+    .gc-testimony-feature-text h4 {
+        font-size: 1.1rem;
+    }
+
+    /* Submission */
+
+    .gc-testimony-submit {
+        padding: 1.25rem;
+    }
+
+    .gc-submit-number {
+        flex: 0 0 32px;
+        width: 32px;
+        height: 32px;
+    }
+
+    .gc-testimony-open {
+        padding: 0.9rem 1rem;
+    }
 
 }
+
+
 
 /* =========================================================
-   Hide Classes Here: 
+   SECTION VISIBILITY (control panel)
+   Each line hides something in one language.
+   To publish it in that language, delete (or comment out) the line.
+   Welcome and Overview are always visible, so they are not listed.
    ========================================================= */
-.speakers-visible,
-.workshops-visible,
-.transportation-visible,
-.business-visible,
-.volunteer-visible,
-.attractions-visible,
-.volunteer-visible,
-.meals-visible,
-.register-visible,
-.lodging-visible,
-.price-visible,
-.conferenceResources-visible,
-.footerIcons-visible {
-	display: none !important;
-}
+
+/* ---- Language switcher (header dropdown, mobile menu link, footer link) ----
+   Hidden on both pages until the Spanish site is ready to launch. */
+html[lang="en"] .gc-lang,
+html[lang="en"] .gc-lang-mobile,
+html[lang="en"] .gc-footer-lang { display: none !important; }
+html[lang="es"] .gc-lang,
+html[lang="es"] .gc-lang-mobile,
+html[lang="es"] .gc-footer-lang { display: none !important; }
+
+/* ---- Testimonies ----
+   Showing on both pages. To hide it, add a line like:
+   html[lang="en"] .testimonies-visible { display: none !important; } */
+
+/* ---- Conference Resources (inside Overview) ---- */
+html[lang="en"] .conferenceResources-visible { display: none !important; }
+html[lang="es"] .conferenceResources-visible { display: none !important; }
+
+/* ---- Registration Fees ---- */
+html[lang="en"] .price-visible { display: none !important; }
+html[lang="es"] .price-visible { display: none !important; }
+
+/* ---- Register ---- */
+html[lang="es"] .register-visible { display: none !important; }
+
+/* ---- Register details (RegFox button, steps, refund note: placeholder text for now) ---- */
+html[lang="en"] .register-details-visible { display: none !important; }
+html[lang="es"] .register-details-visible { display: none !important; }
+
+/* ---- Lodging ---- */
+html[lang="es"] .lodging-visible { display: none !important; }
+
+/* ---- Lodging details (hotel cards, facility fee, notice: placeholder text for now) ---- */
+html[lang="en"] .lodging-details-visible { display: none !important; }
+html[lang="es"] .lodging-details-visible { display: none !important; }
+
+/* ---- Meals ---- */
+html[lang="es"] .meals-visible { display: none !important; }
+
+/* ---- Meals details (pricing tables, deadline: placeholder text for now) ---- */
+html[lang="en"] .meals-details-visible { display: none !important; }
+html[lang="es"] .meals-details-visible { display: none !important; }
+
+/* ---- Excursions ---- */
+html[lang="es"] .excursions-visible { display: none !important; }
+
+/* ---- Speakers ---- */
+html[lang="en"] .speakers-visible { display: none !important; }
+html[lang="es"] .speakers-visible { display: none !important; }
+
+/* ---- Workshops ---- */
+html[lang="en"] .workshops-visible { display: none !important; }
+html[lang="es"] .workshops-visible { display: none !important; }
+
+/* ---- Volunteer ---- */
+html[lang="es"] .volunteer-visible { display: none !important; }
+
+/* ---- Business ---- */
+/*html[lang="en"] .business-visible { display: none !important; }
+html[lang="es"] .business-visible { display: none !important; }*/
+
+/* ---- Business documents panel ("Watch the area below…" and the document cards) ---- */
+html[lang="en"] .gc-business-panel { display: none !important; }
+html[lang="es"] .gc-business-panel { display: none !important; }
+
+/* ---- Transportation ---- 
+html[lang="en"] .transportation-visible { display: none !important; }
+html[lang="es"] .transportation-visible { display: none !important; } */
+
+/* ---- Not built yet (keep hidden until the section exists) ---- */
+.attractions-visible { display: none !important; }
+
+/* ---- Footer social icons and welcome footer ---- */
+.footerIcons-visible,
+.gc-welcome-footer { display: none !important; }
+
+/* ---- Small pieces not ready in Spanish ----
+   Add class="es-hide" to any element in es/index.html */
+html[lang="es"] .es-hide { display: none !important; }
 
 /* Hide August 2026 Convention Promotion */
 .gc-promotion-header,
@@ -8929,3 +9137,1100 @@ section[id] {
 }
 
 
+
+
+/* =========================================================
+   LANGUAGE SWITCHER (shared by English and /es/ pages)
+   ========================================================= */
+
+/* Hielo clips the header while it sits over the banner;
+   allow the dropdown to show below it. */
+#header,
+#header.alt {
+	overflow: visible !important;
+}
+
+.gc-lang {
+	position: relative;
+	flex-shrink: 0;
+	margin-left: 1.5rem;
+	line-height: 1;
+}
+
+.gc-lang-toggle {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.4rem;
+	padding: 0.45rem 0.7rem;
+	border: 1px solid rgba(255, 255, 255, 0.45);
+	border-radius: 999px;
+	color: #fff;
+	font-size: 0.72rem;
+	font-weight: 500;
+	letter-spacing: 0.06em;
+	list-style: none;
+	cursor: pointer;
+	user-select: none;
+	transition: color 0.25s ease, border-color 0.25s ease;
+}
+
+/* Remove the default disclosure triangle */
+.gc-lang-toggle::-webkit-details-marker { display: none; }
+.gc-lang-toggle::marker { content: ""; }
+
+/* Small caret */
+.gc-lang-toggle::after {
+	content: "";
+	width: 0.4rem;
+	height: 0.4rem;
+	margin-left: 0.1rem;
+	border-right: 1.5px solid currentColor;
+	border-bottom: 1.5px solid currentColor;
+	transform: translateY(-2px) rotate(45deg);
+	transition: transform 0.2s ease;
+}
+
+.gc-lang[open] .gc-lang-toggle::after {
+	transform: translateY(1px) rotate(-135deg);
+}
+
+.gc-lang-toggle:hover,
+.gc-lang-toggle:focus-visible,
+.gc-lang[open] .gc-lang-toggle {
+	color: #DAA628;
+	border-color: #DAA628;
+	outline: none;
+}
+
+.gc-lang-globe {
+	width: 15px;
+	height: 15px;
+	fill: none;
+	stroke: currentColor;
+	stroke-width: 1.6;
+}
+
+.gc-lang-menu {
+	position: absolute;
+	top: calc(100% + 0.6rem);
+	right: 0;
+	z-index: 10002;
+	min-width: 9rem;
+	margin: 0;
+	padding: 0.4rem 0;
+	list-style: none;
+	background: #fff;
+	border-radius: 8px;
+	box-shadow: 0 10px 30px rgba(0, 0, 0, 0.18);
+	text-align: left;
+}
+
+.gc-lang-menu li {
+	margin: 0;
+	padding: 0;
+}
+
+.gc-lang-menu a {
+	display: block;
+	padding: 0.6rem 1rem;
+	color: #333 !important;
+	font-size: 0.85rem;
+	line-height: 1.2;
+	text-decoration: none !important;
+	border-bottom: none !important;
+	white-space: nowrap;
+}
+
+.gc-lang-menu a:hover,
+.gc-lang-menu a:focus {
+	background: #F3F0FA;
+	color: #4C3B93 !important;
+}
+
+.gc-lang-menu a.is-active {
+	color: #4C3B93 !important;
+	font-weight: 600;
+}
+
+.gc-lang-menu a.is-active::after {
+	content: " \2713";
+	color: #DAA628;
+}
+
+/* Mobile slide-out: separate the language link from the section links */
+#menu > ul.links > li.gc-lang-mobile > a {
+	margin-top: 0.75rem;
+	border-top: solid 1px rgba(255, 255, 255, 0.35) !important;
+	color: #DAA628 !important;
+}
+
+/* Logo takes the spare space, so the right-hand items stay right
+   whether or not the language switcher is showing */
+#header > .logo {
+	margin-right: auto;
+}
+
+/* When the desktop nav collapses, keep the switcher beside the Menu button */
+@media screen and (max-width: 1200px) {
+	.gc-lang {
+		margin-left: auto;
+		margin-right: 1rem;
+	}
+	#header .mobile-menu-toggle {
+		margin-left: 0 !important;
+	}
+}
+
+@media screen and (max-width: 480px) {
+	.gc-lang {
+		margin-right: 0.75rem;
+	}
+	.gc-lang-toggle {
+		padding: 0.35rem 0.55rem;
+	}
+}
+
+
+/* =========================================================
+   SITE IMPROVEMENTS (Nov 2026)
+   Navigation, accessibility and polish. Same colour scheme:
+   purple #4C3B93 · light purple #5D4AA8 · gold #DAA628
+   ========================================================= */
+
+:root {
+	--gc-purple: #4C3B93;
+	--gc-purple-light: #5D4AA8;
+	--gc-purple-dark: #2F2266;
+	--gc-gold: #DAA628;
+	--gc-header-h: 64px;
+}
+
+@media screen and (max-width: 1200px) {
+	:root { --gc-header-h: 56px; }
+}
+
+
+/* ---------------------------------------------------------
+   Smooth scrolling that lands headings below the fixed header
+   --------------------------------------------------------- */
+
+html {
+	scroll-behavior: smooth;
+}
+
+#main:focus {
+	outline: none;
+}
+
+
+/* ---------------------------------------------------------
+   Header: always pinned to the top (no gap over the banner,
+   no jump when scrolling), shadow deepens once scrolled
+   --------------------------------------------------------- */
+
+#header,
+#header.alt,
+#header.reveal {
+	position: fixed !important;
+	top: 0 !important;
+	left: 0;
+	right: 0;
+	height: var(--gc-header-h);
+	line-height: normal;
+	-webkit-animation: none !important;
+	animation: none !important;
+	transition: box-shadow 0.3s ease, background-color 0.3s ease;
+}
+
+#header.is-scrolled {
+	box-shadow: 0 6px 24px rgba(30, 20, 70, 0.28) !important;
+}
+
+/* Banner starts below the header instead of behind it */
+#banner {
+	margin-top: var(--gc-header-h);
+}
+
+@media screen and (min-width: 981px) {
+	#banner.banner.full {
+		height: calc(100vh - var(--gc-header-h)) !important;
+		min-height: 0;
+	}
+}
+
+
+/* ---------------------------------------------------------
+   Desktop navigation: active-section indicator + Register CTA
+   --------------------------------------------------------- */
+
+#header .desktop-links a {
+	background-image: linear-gradient(var(--gc-gold), var(--gc-gold));
+	background-repeat: no-repeat;
+	background-position: center bottom;
+	background-size: 0 3px;
+	transition: color 0.25s ease, transform 0.25s ease, background-size 0.25s ease;
+}
+
+#header .desktop-links a:hover,
+#header .desktop-links a:focus-visible {
+	transform: none;
+	background-size: 100% 3px;
+}
+
+#header .desktop-links a.is-active {
+	color: var(--gc-gold) !important;
+	background-size: 100% 3px;
+}
+
+/* Register is the main action, so it gets a gold button */
+#header .desktop-links a.gc-nav-cta {
+	height: auto;
+	padding: 0.6rem 1.15rem;
+	margin-left: 0.35rem;
+	border-radius: 999px;
+	background: var(--gc-gold);
+	color: var(--gc-purple-dark) !important;
+	font-weight: 600;
+	box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+	transition: background-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+#header .desktop-links a.gc-nav-cta:hover,
+#header .desktop-links a.gc-nav-cta:focus-visible,
+#header .desktop-links a.gc-nav-cta.is-active {
+	background: #fff;
+	color: var(--gc-purple) !important;
+	transform: translateY(-1px);
+	box-shadow: 0 4px 14px rgba(0, 0, 0, 0.2);
+}
+
+
+/* ---------------------------------------------------------
+   Mobile slide-out menu
+   --------------------------------------------------------- */
+
+#menu {
+	padding-top: 4.5rem;
+	box-shadow: -10px 0 40px rgba(20, 10, 50, 0.35);
+}
+
+#menu > ul.links > li > a:not(.button) {
+	position: relative;
+	padding: 0.35rem 0 0.35rem 0.9rem;
+	min-height: 44px; /* comfortable tap target */
+	display: flex;
+	align-items: center;
+	font-size: 0.85rem;
+}
+
+/* Gold bar beside the section you're currently reading */
+#menu > ul.links > li > a:not(.button)::before {
+	content: "";
+	position: absolute;
+	left: 0;
+	top: 50%;
+	width: 3px;
+	height: 0;
+	background: var(--gc-gold);
+	border-radius: 2px;
+	transform: translateY(-50%);
+	transition: height 0.2s ease;
+}
+
+#menu > ul.links > li.is-active > a:not(.button) {
+	color: var(--gc-gold) !important;
+	font-weight: 600;
+}
+
+#menu > ul.links > li.is-active > a:not(.button)::before {
+	height: 60%;
+}
+
+#menu > ul.links > li.gc-lang-mobile > a {
+	padding-top: 1rem;
+}
+
+
+/* ---------------------------------------------------------
+   Accessibility: skip link, visible keyboard focus, motion
+   --------------------------------------------------------- */
+
+.gc-skip-link {
+	position: fixed;
+	top: 0.75rem;
+	left: 0.75rem;
+	z-index: 10010;
+	padding: 0.75rem 1.25rem;
+	border-radius: 6px;
+	background: var(--gc-gold);
+	color: var(--gc-purple-dark) !important;
+	font-weight: 600;
+	text-decoration: none !important;
+	transform: translateY(-200%);
+	transition: transform 0.2s ease;
+}
+
+.gc-skip-link:focus {
+	transform: translateY(0);
+}
+
+a:focus-visible,
+button:focus-visible,
+summary:focus-visible,
+iframe:focus-visible {
+	outline: 3px solid var(--gc-gold) !important;
+	outline-offset: 3px;
+	border-radius: 4px;
+}
+
+/* Buttons and links that look like buttons: at least 44px to tap */
+.gc-resource-button,
+.gc-workshops-button,
+.gc-register-button,
+.gc-meals-button {
+	min-height: 44px;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	html {
+		scroll-behavior: auto;
+	}
+	*,
+	*::before,
+	*::after {
+		animation-duration: 0.01ms !important;
+		animation-iteration-count: 1 !important;
+		transition-duration: 0.01ms !important;
+	}
+}
+
+
+/* ---------------------------------------------------------
+   Footer: title + quick links
+   --------------------------------------------------------- */
+
+#footer .container {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 1.25rem;
+	padding: 0 1.5rem;
+}
+
+.gc-footer-title {
+	margin: 0;
+	color: #fff;
+	font-size: 1.15rem;
+	font-weight: 600;
+	letter-spacing: 0.02em;
+}
+
+.gc-footer-nav {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: 0.5rem 1.75rem;
+	padding-bottom: 1.75rem;
+	border-bottom: 1px solid rgba(255, 255, 255, 0.18);
+	width: 100%;
+	max-width: 900px;
+}
+
+.gc-footer-nav a {
+	font-size: 0.8rem;
+	font-weight: 500;
+	letter-spacing: 0.06em;
+	text-transform: uppercase;
+	border-bottom: none !important;
+	padding: 0.4rem 0;
+}
+
+#footer .gc-footer-nav a.is-active {
+	color: var(--gc-gold) !important;
+}
+
+#footer .gc-footer-nav a.gc-footer-lang {
+	color: var(--gc-gold) !important;
+	text-transform: none;
+	letter-spacing: 0.02em;
+}
+
+#footer .copyright {
+	margin-top: 1.5rem;
+}
+
+
+/* ---------------------------------------------------------
+   Back-to-top button
+   --------------------------------------------------------- */
+
+.gc-back-to-top {
+	position: fixed;
+	right: 1.25rem;
+	bottom: 1.25rem;
+	z-index: 9000;
+	width: 48px;
+	height: 48px;
+	border-radius: 50%;
+	background: var(--gc-purple);
+	border: 2px solid rgba(255, 255, 255, 0.85) !important;
+	box-shadow: 0 6px 18px rgba(30, 20, 70, 0.3);
+	opacity: 0;
+	visibility: hidden;
+	transform: translateY(12px);
+	transition: opacity 0.25s ease, transform 0.25s ease, visibility 0.25s, background-color 0.25s ease;
+}
+
+/* Up arrow */
+.gc-back-to-top::before {
+	content: "";
+	position: absolute;
+	left: 50%;
+	top: 54%;
+	width: 12px;
+	height: 12px;
+	border-left: 2.5px solid #fff;
+	border-top: 2.5px solid #fff;
+	transform: translate(-50%, -50%) rotate(45deg);
+}
+
+.gc-back-to-top.is-visible {
+	opacity: 1;
+	visibility: visible;
+	transform: translateY(0);
+}
+
+.gc-back-to-top:hover,
+.gc-back-to-top:focus-visible {
+	background: var(--gc-gold);
+}
+
+@media screen and (max-width: 480px) {
+	.gc-back-to-top {
+		right: 1rem;
+		bottom: 1rem;
+		width: 44px;
+		height: 44px;
+	}
+}
+
+/* Tighter spacing just above the collapse point so all links fit comfortably */
+@media screen and (min-width: 1201px) and (max-width: 1320px) {
+	#header .desktop-links {
+		gap: 0.85rem;
+		padding-left: 1.25rem;
+	}
+	#header .desktop-links a.gc-nav-cta {
+		padding: 0.55rem 0.9rem;
+	}
+	.gc-lang {
+		margin-left: 1rem;
+	}
+}
+
+
+/* =========================================================
+   OVERVIEW: introduction card, links and commitment notes
+   ========================================================= */
+
+/* Introduction card sits above the details card */
+.gc-overview-intro {
+	margin-bottom: 2rem;
+}
+
+/* Links inside detail items (e.g. cog7.org/convention) */
+.gc-overview-item-content a {
+	color: #4C3B93;
+	border-bottom: 1px solid rgba(76, 59, 147, 0.35);
+	text-decoration: none;
+	transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.gc-overview-item-content a:hover,
+.gc-overview-item-content a:focus-visible {
+	color: #DAA628;
+	border-bottom-color: #DAA628;
+}
+
+/* Hotel and meal commitment paragraphs, shown in their own box */
+.gc-overview-notes {
+	margin: 0 3rem 2.5rem;
+	padding: 1.75rem 2rem;
+	background: #faf9fd;
+	border: 1px solid #ebe7f3;
+	border-radius: 8px;
+}
+
+.gc-overview-notes p {
+	margin: 0 0 1rem 0;
+	font-size: 0.95rem;
+	line-height: 1.8;
+	color: #555555;
+}
+
+.gc-overview-notes p:last-child {
+	margin-bottom: 0;
+}
+
+@media screen and (max-width: 736px) {
+	.gc-overview-notes {
+		margin: 0 1.25rem 1.5rem;
+		padding: 1.25rem 1.25rem;
+	}
+}
+
+
+/* =========================================================
+   VIDEO TESTIMONIES: approved invitation layout
+   ========================================================= */
+
+/* Submission paragraph sits beside the video, so give it body-text size */
+.gc-testimony-feature-text p {
+	font-size: 0.95rem;
+	line-height: 1.8;
+	color: #555555;
+}
+
+/* Links in the invitation (YouTube example, email) */
+.gc-testimony-intro-card a,
+.gc-testimony-feature-text a {
+	color: #51369a;
+	font-weight: 600;
+	overflow-wrap: anywhere;
+	border-bottom: 1px solid rgba(81, 54, 154, 0.35);
+	text-decoration: none;
+}
+
+.gc-testimony-intro-card a:hover,
+.gc-testimony-intro-card a:focus-visible,
+.gc-testimony-feature-text a:hover,
+.gc-testimony-feature-text a:focus-visible {
+	color: #DAA628;
+	border-bottom-color: #DAA628;
+}
+
+/* The notice now follows the video card directly */
+.gc-testimony-feature + .gc-testimony-open {
+	margin-top: 0;
+}
+
+/* Combined testimony card: example video sits between the paragraphs */
+.gc-testimony-combined {
+	margin-bottom: 0;
+}
+
+.gc-testimony-combined .gc-testimony-example {
+	max-width: 760px;
+	margin: 0.25rem auto 1.75rem;
+}
+
+.gc-testimony-combined .gc-testimony-open {
+	margin-top: 1.75rem;
+}
+
+@media screen and (max-width: 736px) {
+	.gc-testimony-combined .gc-testimony-example {
+		margin: 0.25rem 0 1.5rem;
+	}
+}
+
+
+/* =========================================================
+   LODGING: current message (until hotel details are ready)
+   ========================================================= */
+
+.gc-lodging-message {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 1rem;
+	padding: 1rem 0;
+	text-align: center;
+}
+
+.gc-lodging-message-icon {
+	width: 56px;
+	height: 56px;
+	padding: 12px;
+	background: #f0ebfb;
+	border-radius: 14px;
+}
+
+.gc-lodging-message p {
+	margin: 0;
+	max-width: 40rem;
+	font-size: 1.1rem;
+	font-weight: 500;
+	line-height: 1.7;
+	color: #333333;
+}
+
+
+/* =========================================================
+   SECTION BANDS
+   site.js alternates these on the sections that are showing,
+   so each section reads as its own band.
+   ========================================================= */
+
+main > section.gc-band-white {
+	background: #ffffff !important;
+}
+
+main > section.gc-band-gray {
+	background: #f7f8fa !important;
+}
+
+/* No white strip between the last section and the footer */
+#main {
+	padding-bottom: 0 !important;
+	margin-bottom: 0 !important;
+}
+
+
+/* =========================================================
+   VOLUNTEER: approved content layout
+   ========================================================= */
+
+/* "Areas of service include . . ." reads as a lead-in sentence, as written */
+.gc-volunteer-section-heading h3 {
+	text-transform: none !important;
+	letter-spacing: 0 !important;
+	font-size: 1.05rem !important;
+	font-weight: 600;
+	color: #4C3B93;
+}
+
+/* Easier-to-read area descriptions */
+.gc-volunteer-service-card p {
+	font-size: 0.88rem !important;
+	line-height: 1.7 !important;
+	color: #5a5570 !important;
+}
+
+
+/* =========================================================
+   READABLE TEXT SIZE
+   Body text in every section is at least as large as the
+   Welcome and Overview text (1rem). Applies to hidden
+   sections too, so new content follows the same size.
+   ========================================================= */
+
+:is(#testimonies, #price-reference, #register, #lodging, #meals, #excursions,
+    #speakers, #workshops, #volunteer, #transportation, #business, #attractions)
+	:is(p, li, td) {
+	font-size: 1rem !important;
+	line-height: 1.8 !important;
+}
+
+/* The January "coming soon" messages stay slightly larger */
+:is(#register, #lodging, #meals, #excursions) .gc-lodging-message p {
+	font-size: 1.1rem !important;
+	line-height: 1.7 !important;
+}
+
+/* Card and item titles a step above body text */
+:is(#volunteer, #workshops, #speakers, #register, #lodging, #meals, #price-reference) h4 {
+	font-size: 1.05rem !important;
+}
+
+/* "The submission window is now open!" badge */
+.gc-testimony-open span {
+	font-size: 1rem !important;
+}
+
+
+/* =========================================================
+   BUSINESS
+   ========================================================= */
+
+.gc-business-content {
+	padding: 2.5rem 3rem;
+}
+
+.gc-business-content p {
+	margin: 0 0 1.25rem 0;
+	color: #555555;
+}
+
+.gc-business-content strong {
+	color: #333333;
+	font-weight: 600;
+}
+
+.gc-business-content a {
+	color: #51369a;
+	font-weight: 600;
+	text-decoration: none;
+	border-bottom: 1px solid rgba(81, 54, 154, 0.35);
+	overflow-wrap: anywhere;
+}
+
+.gc-business-content a:hover,
+.gc-business-content a:focus-visible {
+	color: #DAA628;
+	border-bottom-color: #DAA628;
+}
+
+.gc-business-lead {
+	color: #4C3B93 !important;
+	font-weight: 600;
+}
+
+/* Document list */
+.gc-business-docs {
+	list-style: none;
+	margin: 0 0 0.5rem 0;
+	padding: 0;
+	display: grid;
+	gap: 0.75rem;
+}
+
+.gc-business-docs li {
+	position: relative;
+	margin: 0;
+	padding: 0.95rem 1.25rem 0.95rem 3.25rem;
+	background: #faf9fd;
+	border: 1px solid #ebe7f3;
+	border-radius: 8px;
+	color: #333333;
+	font-weight: 500;
+}
+
+/* Document icon */
+.gc-business-docs li::before {
+	content: "";
+	position: absolute;
+	left: 1.1rem;
+	top: 50%;
+	width: 1.25rem;
+	height: 1.25rem;
+	transform: translateY(-50%);
+	background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 2h8l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2z' fill='%23794cd1'/%3E%3Cpath d='M14 2v5h5' fill='%23c9b6f0'/%3E%3Cpath d='M8 12h8M8 16h6' stroke='%23fff' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
+.gc-business-divider {
+	height: 1px;
+	margin: 2.25rem 0;
+	background: #e5e5e5;
+}
+
+.gc-business-heading {
+	margin: 0 0 1.25rem 0;
+	color: #4C3B93;
+	font-size: 1.3rem;
+	font-weight: 600;
+	letter-spacing: 0;
+	text-transform: none;
+}
+
+@media screen and (max-width: 736px) {
+	.gc-business-content {
+		padding: 1.75rem 1.25rem;
+	}
+	.gc-business-docs li {
+		padding-left: 2.9rem;
+	}
+	.gc-business-docs li::before {
+		left: 0.9rem;
+	}
+}
+
+
+/* ---------------------------------------------------------
+   BUSINESS: documents panel
+   --------------------------------------------------------- */
+
+.gc-business-panel {
+	margin: 1.75rem 0 0.5rem;
+	padding: 1.75rem;
+	background: linear-gradient(180deg, #f5f1fd 0%, #faf9fd 100%);
+	border: 1px solid #e6dff5;
+	border-radius: 14px;
+}
+
+.gc-business-panel-header {
+	display: flex;
+	align-items: center;
+	gap: 0.9rem;
+	margin-bottom: 1.35rem;
+}
+
+/* Calendar icon beside the lead sentence */
+.gc-business-panel-icon {
+	flex: none;
+	width: 42px;
+	height: 42px;
+	border-radius: 10px;
+	background: #4C3B93 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='1.8' stroke-linecap='round'%3E%3Crect x='3.5' y='5' width='17' height='15.5' rx='2.5'/%3E%3Cpath d='M3.5 10h17M8 3v4M16 3v4'/%3E%3Ccircle cx='12' cy='15' r='1.2' fill='%23DAA628' stroke='none'/%3E%3C/svg%3E") center / 22px no-repeat;
+}
+
+.gc-business-panel .gc-business-lead {
+	margin: 0 !important;
+	font-size: 1.05rem !important;
+	line-height: 1.5 !important;
+}
+
+/* Two-column grid of document cards */
+.gc-business-panel .gc-business-docs {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 0.85rem;
+	margin: 0;
+}
+
+.gc-business-panel .gc-business-docs li {
+	display: flex;
+	align-items: center;
+	flex-wrap: wrap;
+	min-height: 72px;
+	padding: 0.9rem 1.1rem 0.9rem 4.1rem;
+	background: #ffffff;
+	border: 1px solid #e6dff5;
+	border-radius: 10px;
+	box-shadow: 0 2px 8px rgba(76, 59, 147, 0.06);
+	color: #2f2a40;
+	font-weight: 600;
+	line-height: 1.5 !important;
+	transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.gc-business-panel .gc-business-docs li:not(.is-pending):hover {
+	transform: translateY(-1px);
+	box-shadow: 0 6px 18px rgba(76, 59, 147, 0.12);
+}
+
+/* Odd last card spans the full width so the grid ends evenly */
+.gc-business-panel .gc-business-docs li:last-child:nth-child(odd) {
+	grid-column: 1 / -1;
+}
+
+/* Document icon tile */
+.gc-business-panel .gc-business-docs li::before {
+	left: 1rem;
+	width: 40px;
+	height: 40px;
+	border-radius: 9px;
+	background: #794cd1 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 2h8l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2z' fill='%23fff'/%3E%3Cpath d='M14 2v5h5' fill='%23d9ccf5'/%3E%3Cpath d='M8 12h8M8 16h6' stroke='%23794cd1' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E") center / 22px no-repeat;
+}
+
+/* Not available yet: softer card, dashed outline, muted icon */
+.gc-business-panel .gc-business-docs li.is-pending {
+	background: rgba(255, 255, 255, 0.55);
+	border: 1px dashed #cfc4e6;
+	box-shadow: none;
+	color: #6f6888;
+	font-weight: 500;
+}
+
+.gc-business-panel .gc-business-docs li.is-pending::before {
+	background: #ece7f6 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 2h8l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2z' fill='%23fff'/%3E%3Cpath d='M14 2v5h5' fill='%23e6e0f2'/%3E%3Cpath d='M8 12h8M8 16h6' stroke='%23b3a9cc' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E") center / 22px no-repeat;
+}
+
+/* Links: small "opens a file" arrow after each one */
+.gc-business-panel .gc-business-docs a {
+	white-space: nowrap;
+}
+
+.gc-business-panel .gc-business-docs a::after {
+	content: "";
+	display: inline-block;
+	width: 0.7em;
+	height: 0.7em;
+	margin-left: 0.25em;
+	vertical-align: 0.05em;
+	background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12' fill='none' stroke='%2351369a' stroke-width='1.6' stroke-linecap='round'%3E%3Cpath d='M4 2h6v6M10 2 3 9'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
+@media screen and (max-width: 736px) {
+	.gc-business-panel {
+		padding: 1.25rem 1rem;
+	}
+	.gc-business-panel .gc-business-docs {
+		grid-template-columns: minmax(0, 1fr);
+	}
+	.gc-business-panel .gc-business-docs li {
+		padding-left: 3.75rem;
+	}
+	.gc-business-panel .gc-business-docs li::before {
+		left: 0.85rem;
+		width: 36px;
+		height: 36px;
+	}
+}
+
+/* Item text stays one inline run so spaces and punctuation render exactly as written */
+.gc-business-panel .gc-doc-text {
+	display: block;
+}
+
+/* Breathing room between the icon tile and the text */
+.gc-business-panel .gc-business-docs li {
+	padding-left: calc(1rem + 40px + 1rem) !important;
+}
+
+@media screen and (max-width: 736px) {
+	.gc-business-panel .gc-business-docs li {
+		padding-left: calc(0.85rem + 36px + 0.85rem) !important;
+	}
+}
+
+
+/* =========================================================
+   TRANSPORTATION
+   ========================================================= */
+
+.gc-transport-grid {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 1.5rem;
+	width: 100%;
+	max-width: 1000px; /* same width as the other section cards */
+	margin: 0 auto;
+}
+
+.gc-transport-card {
+	padding: 2rem 2.25rem;
+	background: #ffffff;
+	border: 1px solid #ece8f4;
+	border-radius: 14px;
+	box-shadow: 0 10px 30px rgba(76, 59, 147, 0.07);
+}
+
+/* Air spans the full width and splits into two columns */
+.gc-transport-air {
+	grid-column: 1 / -1;
+}
+
+.gc-transport-columns {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 0 2.5rem;
+}
+
+.gc-transport-ground {
+	padding-left: 2.5rem !important;
+	/*border-left: 1px solid #ece8f4;* Hides middle link J.N */
+}
+
+.gc-transport-title {
+	display: flex;
+	align-items: center;
+	gap: 0.85rem;
+	margin: 0 0 1.25rem 0;
+	color: #4C3B93;
+	font-size: 1.35rem;
+	font-weight: 600;
+	letter-spacing: 0;
+	text-transform: none;
+}
+
+.gc-transport-icon {
+	flex: none;
+	width: 44px;
+	height: 44px;
+	border-radius: 11px;
+	background-color: #4C3B93;
+	background-position: center;
+	background-size: 24px;
+	background-repeat: no-repeat;
+}
+
+.gc-icon-air   { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M21 15.5 13.5 11V5.5a1.5 1.5 0 0 0-3 0V11L3 15.5v2l7.5-2.3V19l-2 1.5V22l3.5-1 3.5 1v-1.5l-2-1.5v-3.8l7.5 2.3z' fill='%23fff' stroke='none'/%3E%3C/svg%3E"); }
+.gc-icon-train { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='5' y='3' width='14' height='14' rx='3'/%3E%3Cpath d='M5 10h14M9 21l-2 1M15 21l2 1M8 17l-2 4M16 17l2 4'/%3E%3Ccircle cx='9' cy='13.5' r='1' fill='%23fff'/%3E%3Ccircle cx='15' cy='13.5' r='1' fill='%23fff'/%3E%3C/svg%3E"); }
+.gc-icon-car   { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 16V12l2-5h10l2 5v4'/%3E%3Cpath d='M3.5 12h17v5h-17z' fill='%23fff' stroke='none'/%3E%3Ccircle cx='7.5' cy='17.5' r='2' fill='%234C3B93' stroke='%23fff'/%3E%3Ccircle cx='16.5' cy='17.5' r='2' fill='%234C3B93' stroke='%23fff'/%3E%3C/svg%3E"); }
+
+/* Lists with gold dots */
+.gc-transport-list,
+.gc-transport-list ul {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+
+.gc-transport-list li {
+	position: relative;
+	margin: 0 0 0.85rem 0;
+	padding-left: 1.35rem;
+	color: #555555;
+}
+
+.gc-transport-list li:last-child {
+	margin-bottom: 0;
+}
+
+.gc-transport-list li::before {
+	content: "";
+	position: absolute;
+	left: 0;
+	top: 0.72em;
+	width: 7px;
+	height: 7px;
+	border-radius: 50%;
+	background: #DAA628;
+}
+
+/* Nested items: indented, with a smaller purple dot */
+.gc-transport-list li ul {
+	margin-top: 0.65rem;
+}
+
+.gc-transport-list li li {
+	margin-bottom: 0.45rem;
+}
+
+.gc-transport-list li li::before {
+	width: 6px;
+	height: 6px;
+	background: #b3a3dd;
+}
+
+.gc-transport-list a {
+	color: #51369a;
+	font-weight: 600;
+	text-decoration: none;
+	border-bottom: 1px solid rgba(81, 54, 154, 0.35);
+	overflow-wrap: anywhere;
+}
+
+.gc-transport-list a:hover,
+.gc-transport-list a:focus-visible {
+	color: #DAA628;
+	border-bottom-color: #DAA628;
+}
+
+/* Driving distances as tidy rows */
+.gc-transport-distances li {
+	margin: 0 !important;
+	padding-top: 0.45rem;
+	padding-bottom: 0.45rem;
+	border-bottom: 1px dashed #e6e0f2;
+}
+
+.gc-transport-distances li:last-child {
+	border-bottom: none;
+}
+
+.gc-transport-distances li::before {
+	top: 1.15em !important;
+}
+
+@media screen and (max-width: 980px) {
+	.gc-transport-grid,
+	.gc-transport-columns {
+		grid-template-columns: minmax(0, 1fr);
+	}
+	.gc-transport-ground {
+		margin-top: 0.85rem !important;
+		padding-left: 0 !important;
+		border-left: none;
+	}
+}
+
+@media screen and (max-width: 736px) {
+	.gc-transport-card {
+		padding: 1.5rem 1.25rem;
+	}
+}

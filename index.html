@@ -4,26 +4,48 @@
 	templated.co @templatedco
 	Released for free under the Creative Commons Attribution 3.0 license (templated.co/license)
 -->
-<html>
+<html lang="en">
 	<head>
-		<title>GC Convention 2027</title>
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>GC Convention 2027</title>
+		<meta name="description" content="Biennial Convention of the Church of God (Seventh Day), June 28 – July 3, 2027 in Greensboro, North Carolina. Theme: In His Presence." />
+		<meta name="theme-color" content="#4C3B93" />
+
+		<!-- Social sharing preview -->
+		<meta property="og:type" content="website" />
+		<meta property="og:title" content="GC Convention 2027 – In His Presence" />
+		<meta property="og:description" content="June 28 – July 3, 2027 · Greensboro, North Carolina" />
+		<meta property="og:image" content="images/slide01.jpg" />
+
+		<!-- Fonts (loaded here instead of @import in CSS so they don't block rendering) -->
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&amp;display=swap" />
+
 		<link rel="stylesheet" href="assets/css/main.css" />
+		<link rel="alternate" hreflang="en" href="index.html" />
+		<link rel="alternate" hreflang="es" href="es/index.html" />
 	</head>
-	<body>
+	<body id="top">
+
+		<!-- Keyboard / screen-reader shortcut past the navigation -->
+		<a class="gc-skip-link" href="#main">Skip to content</a>
 
 		<!-- Header -->
 		<header id="header" class="alt">
-		<div class="logo"><a href="index.html">GC Convention 2027</a></div>
+		<div class="logo"><a href="#top">GC Convention 2027</a></div>
 
 		<!-- Desktop -->
-		<nav class="desktop-links">
+		<nav class="desktop-links" aria-label="Main">
 			<a class="welcome-visible" href="#welcome">Welcome</a>
 			<a class="overview-visible" href="#overview">Overview</a>
+			<a class="testimonies-visible" href="#testimonies">Testimonies</a>
+			<!-- To show Register as a gold button, add "gc-nav-cta" to this link's class -->
 			<a class="register-visible" href="#register">Register</a>
 			<a class="lodging-visible" href="#lodging">Lodging</a>
 			<a class="meals-visible" href="#meals">Meals</a>
+			<a class="excursions-visible" href="#excursions">Excursions</a>
 			<a class="speakers-visible" href="#speakers">Speakers</a>
 			<a class="workshops-visible" href="#workshops">Workshops</a>
 			<a class="transportation-visible" href="#transportation">Transportation</a>
@@ -32,81 +54,52 @@
 			<a class="attractions-visible" href="#attractions">Attractions</a>
 		</nav>
 
+		<!-- Language Switcher -->
+		<details class="gc-lang">
+			<summary class="gc-lang-toggle" aria-label="Language: English. Choose a language">
+				<svg class="gc-lang-globe" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 0 20M12 2a15.3 15.3 0 0 0 0 20"/></svg>
+				<span class="gc-lang-current">EN</span>
+			</summary>
+			<ul class="gc-lang-menu">
+				<li><a class="gc-lang-link is-active" href="index.html" hreflang="en" lang="en" aria-current="page">English</a></li>
+				<li><a class="gc-lang-link" href="es/index.html" hreflang="es" lang="es">Español</a></li>
+			</ul>
+		</details>
+
 		<!-- Mobile Menu Button -->
-		<a href="#menu" class="mobile-menu-toggle">Menu</a>
+		<a href="#menu" class="mobile-menu-toggle" aria-controls="menu" aria-expanded="false">Menu</a>
 		</header>
 
 		<!-- Mobile Slide-Out Nav -->
-		<nav id="menu">
+		<nav id="menu" aria-label="Mobile">
 			<ul class="links">
 				<li class="welcome-visible"><a href="#welcome">Welcome</a></li>
 				<li class="overview-visible"><a href="#overview">Overview</a></li>
+				<li class="testimonies-visible"><a href="#testimonies">Testimonies</a></li>
 				<li class="register-visible"><a href="#register">Register</a></li>
 				<li class="lodging-visible"><a href="#lodging">Lodging</a></li>
 				<li class="meals-visible"><a href="#meals">Meals</a></li>
+				<li class="excursions-visible"><a href="#excursions">Excursions</a></li>
 				<li class="speakers-visible"><a href="#speakers">Speakers</a></li>
 				<li class="workshops-visible"><a href="#workshops">Workshops</a></li>
 				<li class="transportation-visible"><a href="#transportation">Transportation</a></li>
 				<li class="business-visible"><a href="#business">Business</a></li>
 				<li class="volunteer-visible"><a href="#volunteer">Volunteer</a></li>
 				<li class="attractions-visible"><a href="#attractions">Attractions</a></li>
+				<li class="gc-lang-mobile"><a class="gc-lang-link" href="es/index.html" hreflang="es" lang="es">Español</a></li>
 			</ul>
 		</nav>
 
 		<!-- Banner -->
-			<!-- Banner -->
 			<section id="banner" class="banner full">
 				<article>
 					<img src="images/slide01.jpg" alt="2027 GC Convention - In His Presence" />
 				</article>
 			</section>
 
-		<!-- One 
-			<section id="one" class="wrapper style2">
-				<div class="inner">
-					<div class="grid-style">
+		<main id="main" tabindex="-1">
 
-						<div>
-							<div class="box">
-								<div class="image fit">
-									<img src="images/pic02.jpg" alt="" />
-								</div>
-								<div class="content">
-									<header class="align-center">
-										<p>maecenas sapien feugiat ex purus</p>
-										<h2>Lorem ipsum dolor</h2>
-									</header>
-									<p> Cras aliquet urna ut sapien tincidunt, quis malesuada elit facilisis. Vestibulum sit amet tortor velit. Nam elementum nibh a libero pharetra elementum. Maecenas feugiat ex purus, quis volutpat lacus placerat malesuada.</p>
-									<footer class="align-center">
-										<a href="#" class="button alt">Learn More</a>
-									</footer>
-								</div>
-							</div>
-						</div>
-
-						<div>
-							<div class="box">
-								<div class="image fit">
-									<img src="images/pic03.jpg" alt="" />
-								</div>
-								<div class="content">
-									<header class="align-center">
-										<p>mattis elementum sapien pretium tellus</p>
-										<h2>Vestibulum sit amet</h2>
-									</header>
-									<p> Cras aliquet urna ut sapien tincidunt, quis malesuada elit facilisis. Vestibulum sit amet tortor velit. Nam elementum nibh a libero pharetra elementum. Maecenas feugiat ex purus, quis volutpat lacus placerat malesuada.</p>
-									<footer class="align-center">
-										<a href="#" class="button alt">Learn More</a>
-									</footer>
-								</div>
-							</div>
-						</div>
-
-					</div>
-				</div>
-			</section>
-        -->
-        <!-- Welcome -->
+			<!-- Welcome -->
 		<section id="welcome" class="gc-welcome-section">
 			<div class="gc-welcome-inner">
 
@@ -120,8 +113,8 @@
 
 						<p>
 							You are invited to join us for the Biennial Convention of the Church of God 
-							(Seventh Day) <strong>June 28 – July 3, 2027</strong> in 
-							<strong>Greensboro, North Carolina!</strong> Our Convention theme is 
+							(Seventh Day) <strong>June 28 – July 3, 2027</strong>, in 
+							<strong>Greensboro, North Carolina!</strong> Our convention theme is 
 							<strong><em>In His Presence.</em></strong>
 						</p>
 
@@ -155,9 +148,9 @@
 						</p>
 
 						<p class="gc-welcome-closing">
-							<strong>In His Presence</strong><em>. . . everything changes.</em>
+							<strong>In His presence</strong> <em>. . . everything changes.</em>
 						</p>
-
+                        <!--
 						<div class="gc-welcome-footer">
 							<p>
 								Find Convention updates at
@@ -166,6 +159,7 @@
 								</a>.
 							</p>
 						</div>
+						-->
 
 					</div>
 				</div>
@@ -173,16 +167,6 @@
 			</div>
 		</section>
 
-		<!-- Two 
-			<section id="two" class="wrapper style3">
-				<div class="inner">
-					<header class="align-center">
-						<p>Nam vel ante sit amet libero scelerisque facilisis eleifend vitae urna</p>
-						<h2>Morbi maximus justo</h2>
-					</header>
-				</div>
-			</section>
-		-->
 			<!-- Overview -->
 			<section id="overview" class="gc-overview-section">
 				<div class="gc-overview-inner">
@@ -191,6 +175,78 @@
 						<!--<p class="gc-overview-label">Overview</p>-->
 						<h2>Overview</h2>
 					</header>
+
+					<!-- Overview Introduction -->
+					<div class="gc-welcome-card gc-overview-intro">
+						<div class="gc-welcome-content">
+
+							<p>
+								Welcome to the official GC Convention 2027 website. Check back often, as new details
+								will be added when they become available.
+							</p>
+
+							<p>
+								Convention ‘27 is scheduled for <strong>June 28 - July 3</strong> in the beautiful city of
+								Greensboro. Centrally located in picturesque North Carolina, Greensboro offers a prime
+								location. It is the midpoint of the East Coast and easily accessible by major interstates,
+								air, and rail. A pleasant climate and warm Southern hospitality await us, making it a
+								wonderful setting for our church family to gather.
+							</p>
+
+							<p>
+								This Biennial Convention is mandated by our bylaws and serves to fulfill the business of
+								our church organization. We will elect our board of directors, consider amendments, and
+								hear Ministry reports and the like. This original mandate of caring for the business of
+								the Church has expanded to include an educational conference for the whole family. Yes,
+								the business is still a high priority, but it has become so much more. Come experience
+								it with your brothers and sisters in Christ throughout the USA and Canada!
+							</p>
+
+							<p>
+								Have you attended prior conventions? Then no doubt you already look forward to seeing old
+								friends and family, and even anticipate making new friends from across the region and
+								guests from other countries. We have sometimes referred to convention as a big family
+								reunion. Of course, we are part of the family of God, so come meet your relatives!
+							</p>
+
+							<p>
+								Our theme is <strong><em>In His Presence</em></strong>. There is peace, there is holiness,
+								there is . . .  (how would you complete the phrase?). In His presence, everything changes.
+								Let’s begin by entering His presence. Find rest in His presence. Gather in His presence.
+								From daily workshops to evening services, we look forward to exploring this topic in depth.
+								Come experience His presence together.
+							</p>
+
+							<p>
+								We are fortunate this year to have everything under one roof. Like a circus, we will have
+								a lot going on each day, but booking your hotel room will not be a circus. To book, please
+								use the passkey link provided on the Lodging page. Rooms can be reserved for
+								<strong>$150 per night</strong>. The room rate will be available three days before and
+								after our convention days, so come early or stay late to enjoy the many attractions in the
+								area. For those flying, the hotel offers a complimentary shuttle to and from the
+								Greensboro (GSO) airport. WiFi and free parking are provided for everyone.
+							</p>
+
+							<p>
+								Between now and July, please pray regularly for this important gathering. Pray for the
+								chairman of the board of directors who leads the business sessions; the Convention
+								Planning Committee; workshop leaders and evening speakers; coordinators of the children,
+								youth, and young adult programs; worship team members and ushers; and safe travel for
+								those who will be attending.
+							</p>
+
+							<p>
+								Keep checking back for updates here on our GC Convention ‘27 website.
+							</p>
+
+							<p>
+								Until then, may you experience God’s richest blessings, love, and comfort. Then, come to
+								Greensboro and enjoy being in His presence as we gather to receive, share, and spread the
+								vast richness of the love of God.
+							</p>
+
+						</div>
+					</div>
 
 					<div class="gc-overview-card">
 
@@ -204,7 +260,7 @@
 
 								<div class="gc-overview-item">
 									<div class="gc-overview-icon">
-										<img src="images/location.png" alt="" class="gc-overview-icon-img">
+										<img loading="lazy" src="images/location.png" alt="" class="gc-overview-icon-img">
 									</div>
 
 									<div class="gc-overview-item-content">
@@ -215,7 +271,7 @@
 
 								<div class="gc-overview-item">
 									<div class="gc-overview-icon">
-										<img src="images/schedule.png" alt="" class="gc-overview-icon-img">
+										<img loading="lazy" src="images/schedule.png" alt="" class="gc-overview-icon-img">
 									</div>
 
 									<div class="gc-overview-item-content">
@@ -226,12 +282,34 @@
 
 								<div class="gc-overview-item">
 									<div class="gc-overview-icon">
-										<img src="images/book.png" alt="" class="gc-overview-icon-img">
+										<img loading="lazy" src="images/book.png" alt="" class="gc-overview-icon-img">
 									</div>
 
 									<div class="gc-overview-item-content">
 										<span class="gc-overview-item-label">Theme</span>
 										<strong><em>“In His Presence”</em></strong>
+									</div>
+								</div>
+
+								<div class="gc-overview-item">
+									<div class="gc-overview-icon">
+										<img loading="lazy" src="images/info.svg" alt="" class="gc-overview-icon-img">
+									</div>
+
+									<div class="gc-overview-item-content">
+										<span class="gc-overview-item-label">Information</span>
+										<strong><a href="https://cog7.org/convention" target="_blank" rel="noopener">cog7.org/convention</a></strong>
+									</div>
+								</div>
+
+								<div class="gc-overview-item">
+									<div class="gc-overview-icon">
+										<img loading="lazy" src="images/hotel.svg" alt="" class="gc-overview-icon-img">
+									</div>
+
+									<div class="gc-overview-item-content">
+										<span class="gc-overview-item-label">Hotel Cost</span>
+										<strong>$150/standard King or Double/Double</strong>
 									</div>
 								</div>
 
@@ -247,12 +325,12 @@
 
 									<div class="gc-deadline-date">
 										<span>APR</span>
-										<strong>TBD</strong>
+										<strong>30</strong>
 									</div>
 
 									<div class="gc-deadline-content">
-										<strong>Early Bird Registration</strong>
-										<span>Registration deadline</span>
+										<strong>Late Registration</strong>
+										<span>After April 30</span>
 									</div>
 
 								</div>
@@ -261,12 +339,12 @@
 
 									<div class="gc-deadline-date">
 										<span>JUN</span>
-										<strong>TBD</strong>
+										<strong>4</strong>
 									</div>
 
 									<div class="gc-deadline-content">
-										<strong>Hotel Rate Guarantee</strong>
-										<span>Hotel rates are guaranteed through June TBD</span>
+										<strong>Hotel Reservations Deadline</strong>
+										<span>June 4 (not guaranteed after this date)</span>
 									</div>
 
 								</div>
@@ -275,17 +353,52 @@
 
 									<div class="gc-deadline-date">
 										<span>JUN</span>
-										<strong>TBD</strong>
+										<strong>20</strong>
 									</div>
 
 									<div class="gc-deadline-content">
-										<strong>Meal Ticket Purchase</strong>
-										<span>Meal ticket purchase deadline</span>
+										<strong>Excursion Tickets Purchase Deadline</strong>
+										<span>June 20</span>
+										<!-- Approved note, not shown on the page: "arbitrary at this point and may change" -->
+									</div>
+
+								</div>
+
+								<div class="gc-deadline-item">
+
+									<div class="gc-deadline-date">
+										<span>JUN</span>
+										<strong>20</strong>
+									</div>
+
+									<div class="gc-deadline-content">
+										<strong>Meal Ticket Purchase Deadline</strong>
+										<span>June 20</span>
+										<!-- Approved note, not shown on the page: "arbitrary at this point and may change" -->
 									</div>
 
 								</div>
 
 							</div>
+
+						</div>
+
+
+						<!-- Hotel and Meal Commitments -->
+						<div class="gc-overview-notes">
+
+							<p>
+								Your cooperation in reserving a hotel room at our official convention hotel, using the link
+								provided, is so appreciated. We must contract for a certain block of rooms, and if we meet
+								this obligation, our meeting space room rental is almost free (as opposed to what could
+								potentially be upwards of $200,000). Thank you for assisting us in being fiscally responsible.
+							</p>
+
+							<p>
+								Likewise, we must also contract to spend a certain amount for meals. If each person buys
+								just one meal, we can meet our obligation. Please consider purchasing at least one of the
+								available meal ticket options.
+							</p>
 
 						</div>
 
@@ -301,7 +414,7 @@
 								<div class="gc-resource-item">
 
 									<div class="gc-overview-icon">
-										<img src="images/program.png" alt="" class="gc-overview-icon-img">
+										<img loading="lazy" src="images/program.png" alt="" class="gc-overview-icon-img">
 									</div>
 
 									<div class="gc-resource-content">
@@ -321,7 +434,7 @@
 								<div class="gc-resource-item">
 
 									<div class="gc-overview-icon">
-										<img src="images/schedule.png" alt="" class="gc-overview-icon-img">
+										<img loading="lazy" src="images/schedule.png" alt="" class="gc-overview-icon-img">
 									</div>
 
 									<div class="gc-resource-content">
@@ -346,7 +459,7 @@
 			</section>
 
 			<!-- Convention '27 Promotion -->
-			<section id="convention-promotion" class="gc-promotion-section">
+			<section id="testimonies" class="gc-promotion-section testimonies-visible">
 
 				<div class="gc-promotion-inner">
 
@@ -420,173 +533,64 @@
 							<!-- Header -->
 							<div class="gc-testimony-heading">
 
-								<p class="gc-testimony-label">
-									Share Your Story 
-								</p>
-
 								<h2>
-									Video Testimonies
+									Invitation: Video Testimonies
 								</h2>
 
 							</div>
 
 
-							<!-- Invitation -->
-							<div class="gc-testimony-intro-card">
+							<!-- Invitation, example video and submission details (one card) -->
+							<div class="gc-testimony-intro-card gc-testimony-combined">
 
 								<p>
-									Has being <strong>&quot;In His Presence&quot;</strong> changed you? Is there a moment or circumstance in your life when
-									God showed up undeniably? Did the Spirit of peace visit you when you most needed it? Do you
-									have a &quot;God moment&quot; when your worship met His sufficiency?
+									Has being <strong>"in His presence"</strong> changed you? Is there a moment or circumstance in your life
+									when God showed up undeniably? Did the Spirit of peace visit you when you most needed it? Do you have
+									a "God moment" when your worship met His sufficiency?
 								</p>
 
 								<p>
-									<strong>Would you share your story?</strong> The Convention committee would love to receive your
-									submissions in consideration for sharing on our website and other social media leading up to
-									Convention '27. Here is one testimony you can view as an example -
+									If so, <strong>would you share your story?</strong> The Convention Committee would love to consider your
+									submission for sharing on our website and other social media leading up to Convention '27. Here is one
+									testimony you can view as an example:
 								</p>
 
-							</div>
-
-
-							<!-- Featured Testimony -->
-							<div class="gc-testimony-feature">
-
-
-								<!-- Video -->
-								<div class="gc-testimony-video">
+								<!-- Example video (https://youtu.be/GYbea3p-2_w) -->
+								<div class="gc-testimony-video gc-testimony-example">
 
 									<div class="gc-video-wrapper">
-
 										<iframe
-											src="https://www.youtube-nocookie.com/embed/GYbea3p-2_w"
-											title="YouTube video player"
-											frameborder="0"
+											src="https://www.youtube.com/embed/GYbea3p-2_w"
+											loading="lazy"
+											title="Example video testimony"
 											referrerpolicy="strict-origin-when-cross-origin"
 											allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
 											allowfullscreen>
 										</iframe>
-
 									</div>
 
-								</div>
-
-
-								<!-- Video Text -->
-								<div class="gc-testimony-feature-text">
-
-									<p class="gc-feature-label">
-										Featured Testimony
-									</p>
-
-									<h4>
-										An “In His Presence” Story
-									</h4>
-
-									<p>
-										If your video is selected, you will be contacted for more information.
-									</p>
-
-								</div>
-
-							</div>
-
-
-							<!-- How to Submit -->
-							<div class="gc-testimony-submit">
-
-								<div class="gc-submit-heading">
-
-									<p class="gc-testimony-label">
-										Your Testimony
-									</p>
-
-									<h4>
-										How to Submit
-									</h4>
-
-								</div>
-
-
-								<!-- Submission Steps -->
-								<div class="gc-submit-grid">
-
-
-									<!-- Step 1 -->
-									<div class="gc-submit-item">
-
-										<span class="gc-submit-number">
-											1
+									<!-- Video Language Note: was written for the previous video. Confirm captions on the new video before showing it again.
+									<div class="gc-video-language-note">
+										<span class="gc-language-caption" aria-hidden="true">CC</span>
+										<span class="gc-language-description">
+											English audio · Subtítulos en español disponibles
 										</span>
-
-										<div>
-
-											<strong>
-												Record Your Video
-											</strong>
-
-											<p>
-												Please send a video (no longer than 3 minutes).
-											</p>
-
-										</div>
-
 									</div>
-
-
-									<!-- Step 2 -->
-									<div class="gc-submit-item">
-
-										<span class="gc-submit-number">
-											2
-										</span>
-
-										<div>
-
-											<strong>
-												Include Your Information
-											</strong>
-
-											<p>
-												Along with the video, please include the name of the person(s) in the video and the city or church that you attend.
-											</p>
-
-										</div>
-
-									</div>
-
-
-									<!-- Step 3 -->
-									<div class="gc-submit-item">
-
-										<span class="gc-submit-number">
-											3
-										</span>
-
-										<div>
-
-											<strong>
-												Send Your Video
-											</strong>
-
-											<p>
-												Please send a video to Kristi Lang at
-												<a href="mailto:kristenlang09@gmail.com">
-													kristenlang09@gmail.com
-												</a>.
-											</p>
-
-										</div>
-
-									</div>
+									-->
 
 								</div>
 
+								<p>
+									If your video is selected, you will be contacted for more information. Please send it
+									(no longer than three minutes) to Kristi Lang at
+									<a href="mailto:kristenlang09@gmail.com">kristenlang09@gmail.com</a>. Be sure to include the name
+									of the person(s) in the video and the city or church you attend.
+								</p>
 
 								<!-- Submission Notice -->
 								<div class="gc-testimony-open">
 
-									<span class="gc-testimony-open-icon">
+									<span class="gc-testimony-open-icon" aria-hidden="true">
 										✓
 									</span>
 
@@ -606,38 +610,6 @@
 
 			</section>
 
-		<!-- Three 
-			<section id="three" class="wrapper style2">
-				<div class="inner">
-					<header class="align-center">
-						<p class="special">Nam vel ante sit amet libero scelerisque facilisis eleifend vitae urna</p>
-						<h2>Morbi maximus justo</h2>
-					</header>
-					<div class="gallery">
-						<div>
-							<div class="image fit">
-								<a href="#"><img src="images/pic01.jpg" alt="" /></a>
-							</div>
-						</div>
-						<div>
-							<div class="image fit">
-								<a href="#"><img src="images/pic02.jpg" alt="" /></a>
-							</div>
-						</div>
-						<div>
-							<div class="image fit">
-								<a href="#"><img src="images/pic03.jpg" alt="" /></a>
-							</div>
-						</div>
-						<div>
-							<div class="image fit">
-								<a href="#"><img src="images/pic04.jpg" alt="" /></a>
-							</div>
-						</div>
-					</div>
-				</div>
-			</section>
-		-->
 			
 			<!-- Price Reference -->
 			<section id="price-reference" class="gc-price-section price-visible">
@@ -900,13 +872,25 @@
 				<div class="gc-register-inner">
 
 					<header class="gc-register-header">
-						<p class="gc-register-label">Registration</p>
-						<h2>Registration is Open!</h2>
+						<!--<p class="gc-register-label">Registration</p>-->
+						<!-- Use when registration opens: <h2>Registration is Open!</h2> -->
+						<h2>Register</h2>
 					</header>
 
 					<div class="gc-register-card">
 
 						<div class="gc-register-content">
+
+							<!-- Current approved message -->
+							<div class="gc-lodging-message gc-register-message">
+								<img src="images/schedule.png" alt="" class="gc-lodging-message-icon">
+								<p>
+									Registration for the GC Convention program will open in January 2027.
+								</p>
+							</div>
+
+							<!-- Registration details layout (placeholder text). Switch on in main.css: "Register details" -->
+							<div class="register-details-visible">
 
 							<!-- Registration Intro -->
 							<div class="gc-register-intro">
@@ -989,6 +973,9 @@
 
 							</div>
 
+
+							</div>
+							<!-- End registration details layout -->
 						</div>
 
 					</div>
@@ -1001,12 +988,23 @@
 				<div class="gc-lodging-inner">
 
 					<header class="gc-lodging-header">
-						<p class="gc-lodging-label">Lodging</p>
+						<!--<p class="gc-lodging-label">Lodging</p>-->
 						<h2>Lodging</h2>
 					</header>
 
 					<div class="gc-lodging-card">
 						<div class="gc-lodging-content">
+
+							<!-- Current approved message -->
+							<div class="gc-lodging-message">
+								<img src="images/hotel.svg" alt="" class="gc-lodging-message-icon">
+								<p>
+									Registration for your room reservation will be available in January 2027.
+								</p>
+							</div>
+
+							<!-- Hotel details layout (placeholder text). Switch on in main.css: "Lodging details" -->
+							<div class="lodging-details-visible">
 
 							<div class="gc-lodging-intro">
 								<h3>Convention Hotels</h3>
@@ -1154,6 +1152,9 @@
 							</div>
 
 						</div>
+
+							</div>
+							<!-- End hotel details layout -->
 					</div>
 
 				</div>
@@ -1165,12 +1166,23 @@
 				<div class="gc-meals-inner">
 
 					<header class="gc-meals-header">
-						<p class="gc-meals-label">Meals</p>
+						<!--<p class="gc-meals-label">Meals</p>-->
 						<h2>Meals</h2>
 					</header>
 
 					<div class="gc-meals-card">
 						<div class="gc-meals-content">
+
+							<!-- Current approved message -->
+							<div class="gc-lodging-message gc-meals-message">
+								<img src="images/meal.svg" alt="" class="gc-lodging-message-icon">
+								<p>
+									Meal ticket purchases will be available in January, 2027.
+								</p>
+							</div>
+
+							<!-- Meal pricing layout (placeholder text). Switch on in main.css: "Meals details" -->
+							<div class="meals-details-visible">
 
 							<!-- Meal Pricing -->
 							<div class="gc-meals-grid">
@@ -1348,6 +1360,35 @@
 							</div>
 
 						</div>
+
+							</div>
+							<!-- End meal pricing layout -->
+					</div>
+
+				</div>
+			</section>
+
+			<!-- Excursions -->
+			<section id="excursions" class="gc-lodging-section gc-excursions-section excursions-visible">
+				<div class="gc-lodging-inner">
+
+					<header class="gc-lodging-header">
+						<h2>Excursions</h2>
+					</header>
+
+					<div class="gc-lodging-card">
+						<div class="gc-lodging-content">
+
+							<!-- Current approved message -->
+							<div class="gc-lodging-message">
+								<img src="images/excursion.svg" alt="" class="gc-lodging-message-icon">
+								<p>
+									A couple of excursions are being planned for the Monday before Convention. Details will
+									be shared and reservations will be available in January, 2027.
+								</p>
+							</div>
+
+						</div>
 					</div>
 
 				</div>
@@ -1383,7 +1424,7 @@
 									data-speaker="speaker-1"
 								>
 									<div class="gc-speaker-image">
-										<img src="images/user.png" alt="Lorem Ipsum">
+										<img loading="lazy" src="images/user.png" alt="Lorem Ipsum">
 									</div>
 
 									<div class="gc-speaker-info">
@@ -1402,7 +1443,7 @@
 									data-speaker="speaker-2"
 								>
 									<div class="gc-speaker-image">
-										<img src="images/user.png" alt="Lorem Ipsum">
+										<img loading="lazy" src="images/user.png" alt="Lorem Ipsum">
 									</div>
 
 									<div class="gc-speaker-info">
@@ -1421,7 +1462,7 @@
 									data-speaker="speaker-3"
 								>
 									<div class="gc-speaker-image">
-										<img src="images/user.png" alt="Lorem Ipsum">
+										<img loading="lazy" src="images/user.png" alt="Lorem Ipsum">
 									</div>
 
 									<div class="gc-speaker-info">
@@ -1440,7 +1481,7 @@
 									data-speaker="speaker-4"
 								>
 									<div class="gc-speaker-image">
-										<img src="images/user.png" alt="Lorem Ipsum">
+										<img loading="lazy" src="images/user.png" alt="Lorem Ipsum">
 									</div>
 
 									<div class="gc-speaker-info">
@@ -1459,7 +1500,7 @@
 									data-speaker="speaker-5"
 								>
 									<div class="gc-speaker-image">
-										<img src="images/user.png" alt="Lorem Ipsum">
+										<img loading="lazy" src="images/user.png" alt="Lorem Ipsum">
 									</div>
 
 									<div class="gc-speaker-info">
@@ -1478,7 +1519,7 @@
 									data-speaker="speaker-6"
 								>
 									<div class="gc-speaker-image">
-										<img src="images/user.png" alt="Lorem Ipsum">
+										<img loading="lazy" src="images/user.png" alt="Lorem Ipsum">
 									</div>
 
 									<div class="gc-speaker-info">
@@ -1618,79 +1659,6 @@
 			</div>
 
 
-			<!-- Speaker Modal Script -->
-			<script>
-			document.addEventListener('DOMContentLoaded', function () {
-
-				const modal = document.getElementById('gc-speaker-modal');
-				const overlay = modal.querySelector('.gc-speaker-modal-overlay');
-				const closeButton = modal.querySelector('.gc-speaker-modal-close');
-
-				const modalImage = document.getElementById('gc-modal-image');
-				const modalName = document.getElementById('gc-modal-name');
-				const modalTitle = document.getElementById('gc-modal-title');
-				const modalSubtitle = document.getElementById('gc-modal-subtitle');
-				const modalBio = document.getElementById('gc-modal-bio');
-
-				const speakerCards = document.querySelectorAll('.gc-speaker-card');
-
-				function openSpeakerModal(speakerId) {
-
-					const speaker = document.getElementById(speakerId);
-
-					if (!speaker) {
-						return;
-					}
-
-					modalImage.src = speaker.dataset.image;
-					modalImage.alt = speaker.dataset.name;
-
-					modalName.textContent = speaker.dataset.name;
-					modalTitle.textContent = speaker.dataset.title;
-					modalSubtitle.textContent = speaker.dataset.subtitle;
-					modalBio.textContent = speaker.dataset.bio;
-
-					modal.classList.add('is-open');
-					modal.setAttribute('aria-hidden', 'false');
-
-					document.body.style.overflow = 'hidden';
-
-					closeButton.focus();
-				}
-
-				function closeSpeakerModal() {
-
-					modal.classList.remove('is-open');
-					modal.setAttribute('aria-hidden', 'true');
-
-					document.body.style.overflow = '';
-				}
-
-				speakerCards.forEach(function (card) {
-
-					card.addEventListener('click', function () {
-						openSpeakerModal(card.dataset.speaker);
-					});
-
-				});
-
-				closeButton.addEventListener('click', closeSpeakerModal);
-
-				overlay.addEventListener('click', closeSpeakerModal);
-
-				document.addEventListener('keydown', function (event) {
-
-					if (
-						event.key === 'Escape' &&
-						modal.classList.contains('is-open')
-					) {
-						closeSpeakerModal();
-					}
-
-				});
-
-			});
-			</script>
 
 			
 			<!-- Workshops -->
@@ -1782,12 +1750,197 @@
 				</div>
 			</section>
 
+			<!-- Transportation -->
+			<section id="transportation" class="gc-lodging-section gc-transport-section transportation-visible">
+				<div class="gc-lodging-inner">
+
+					<header class="gc-lodging-header">
+						<h2>Transportation</h2>
+					</header>
+
+					<div class="gc-transport-grid">
+
+						<!-- Air -->
+						<div class="gc-transport-card gc-transport-air">
+							<h3 class="gc-transport-title"><span class="gc-transport-icon gc-icon-air" aria-hidden="true"></span>Air</h3>
+
+							<div class="gc-transport-columns">
+								<ul class="gc-transport-list">
+									<li>The Piedmont Triad International (Greensboro) Airport (GSO) is 12 miles (15 minutes) from the hotel.</li>
+									<li>The Raleigh-Durham International Airport (RDU) is 66 miles to the east.</li>
+									<li>The Charlotte Douglas International Airport (CLT) is 98 miles to the southwest.</li>
+								</ul>
+
+								<ul class="gc-transport-list gc-transport-ground">
+									<li>Complimentary shuttle service to and from the Greensboro Airport will be provided.</li>
+									<li>Taxi, Uber, and Lyft services are also available.</li>
+								</ul>
+							</div>
+						</div>
+
+						<!-- Train -->
+						<div class="gc-transport-card">
+							<h3 class="gc-transport-title"><span class="gc-transport-icon gc-icon-train" aria-hidden="true"></span>Train</h3>
+
+							<ul class="gc-transport-list">
+								<li>
+									The Amtrak services Greensboro at the Depot on 236 E. Washington St., Greensboro, NC 27401.
+									Ticketing information can be found online at
+									<a href="https://www.ncbytrain.org/tickets" target="_blank" rel="noopener">https://www.ncbytrain.org/tickets</a>.
+									<ul>
+										<li>The Depot is 5 miles (11 minutes) from the hotel.</li>
+									</ul>
+								</li>
+							</ul>
+						</div>
+
+						<!-- Car -->
+						<div class="gc-transport-card">
+							<h3 class="gc-transport-title"><span class="gc-transport-icon gc-icon-car" aria-hidden="true"></span>Car</h3>
+
+							<ul class="gc-transport-list">
+								<li>
+									Driving distances
+									<ul class="gc-transport-distances">
+										<li>New York City – about 525 miles</li>
+										<li>Chicago – about 725 miles</li>
+										<li>Miami – about 800 miles</li>
+										<li>Dallas – about 1100 miles</li>
+										<li>Denver – about 1600 miles</li>
+									</ul>
+								</li>
+							</ul>
+						</div>
+
+					</div>
+
+				</div>
+			</section>
+
+			<!-- Business -->
+			<section id="business" class="gc-lodging-section gc-business-section business-visible">
+				<div class="gc-lodging-inner">
+
+					<header class="gc-lodging-header">
+						<h2>Business</h2>
+					</header>
+
+					<div class="gc-lodging-card">
+						<div class="gc-business-content">
+
+							<p>
+								General Conference Convention is where we conduct the business of the Church of God (Seventh Day).
+								All members present at convention have a vote in the proceedings and decisions, including electing
+								the board of directors. Your assistance is appreciated in helping to fulfill this responsibility.
+							</p>
+
+							<!-- Documents panel -->
+							<div class="gc-business-panel">
+
+								<div class="gc-business-panel-header">
+									<span class="gc-business-panel-icon" aria-hidden="true"></span>
+									<p class="gc-business-lead">
+										Watch the area below for useful information in the weeks before convention:
+									</p>
+								</div>
+
+							<!--
+								Business documents.
+								Items marked NOT YET show as plain text. When a 2027 file is ready, replace the plain text
+								with the link code in the comment right below it, and put the new address in href="...".
+								Status notes from the approved content are kept as comments for reference.
+							-->
+							<ul class="gc-business-docs">
+
+								<!-- Status: READY (NEED NEW LINK) -->
+								<li>
+									<span class="gc-doc-text">Church Manual (<a href="https://cog7.org/resources/images/Church_Manual-Eng-R2019.pdf" target="_blank" rel="noopener">English</a> / <a href="https://cog7.org/resources/images/Church_Manual-Sp-R2019.pdf" target="_blank" rel="noopener" hreflang="es">Spanish</a>)</span>
+								</li>
+
+								<!-- Status: READY (NEED NEW LINK?) -->
+								<li>
+									<span class="gc-doc-text">Membership Application (<a href="https://cog7.org/resources/images/Membership%20Application-Eng%202021.pdf" target="_blank" rel="noopener">English</a> / <a href="https://cog7.org/resources/images/Membership%20Application-Sp%202021.pdf" target="_blank" rel="noopener" hreflang="es">Spanish</a>)</span>
+								</li>
+
+								<!-- Status: NOT YET -->
+								<li class="is-pending">
+									<span class="gc-doc-text">Proposed Amendments</span>
+									<!-- Link code for later:
+									<a href="PASTE-LINK-HERE" target="_blank" rel="noopener">Proposed Amendments</a>
+									-->
+								</li>
+
+								<!-- Status: NOT YET -->
+								<li class="is-pending">
+									<span class="gc-doc-text">Board Nominees:</span>
+									<!-- Link code for later (2023 file was: https://cog7.org/convention/2023-info/2023-Nominees.pdf):
+									<a href="PASTE-LINK-HERE" target="_blank" rel="noopener">Board Nominees</a>:
+									-->
+								</li>
+
+								<!-- Status: NOT YET -->
+								<li class="is-pending">
+									<span class="gc-doc-text">Convention Program: English/Spanish</span>
+									<!-- Link code for later (2023 files were 2023_Convention_Program-Eng.pdf / -Sp.pdf):
+									Convention Program: <a href="PASTE-ENGLISH-LINK-HERE" target="_blank" rel="noopener">English</a>/<a href="PASTE-SPANISH-LINK-HERE" target="_blank" rel="noopener" hreflang="es">Spanish</a>
+									-->
+								</li>
+
+								<!-- Status: NOT YET -->
+								<li class="is-pending">
+									<span class="gc-doc-text">Convention Workshop Schedule: English/Spanish</span>
+									<!-- Link code for later (2023 files were 2023_Convention_Workshop_Schedule-Eng.pdf / -SP.pdf):
+									Convention Workshop Schedule: <a href="PASTE-ENGLISH-LINK-HERE" target="_blank" rel="noopener">English</a>/<a href="PASTE-SPANISH-LINK-HERE" target="_blank" rel="noopener" hreflang="es">Spanish</a>
+									-->
+								</li>
+
+								<!-- Status: READY (NEED NEW LINK). Current links are the 2023 report files. -->
+								<li>
+									<span class="gc-doc-text">2025 Biennial Report <a href="https://cog7.org/convention/2023-info/2023_Biennial_Report-Eng.pdf" target="_blank" rel="noopener">English</a>/<a href="https://cog7.org/convention/2023-info/2023_Biennial_Report-Sp.pdf" target="_blank" rel="noopener" hreflang="es">Spanish</a></span>
+								</li>
+
+							</ul>
+
+							</div>
+							<!-- End documents panel -->
+
+							<div class="gc-business-divider"></div>
+
+							<h3 class="gc-business-heading">Voting Eligibility at 2027 Convention</h3>
+
+							<p>
+								All members of the General Conference of the Church of God (Seventh Day) who will be at least
+								18 years of age as of June 28, 2027, and who wish to vote during our 2027 convention, should
+								register for convention <strong>no later than May 1, 2027</strong>. They must indicate on the form
+								their intention to vote. Because of the time it may take to validate some memberships, we cannot
+								guarantee that those who register later will be able to vote.
+							</p>
+
+							<p>
+								Additionally, because of the time it takes to process membership applications, this deadline also
+								applies to anyone wishing to become a member before our 2027 convention. No new memberships will
+								be issued the week of convention (June 28 - July 3).
+							</p>
+
+							<p>
+								If you have questions about your membership and voting eligibility, ask your pastor (or designated
+								local leader) to verify that your GC membership is properly recorded at the GC office in Denver.
+								Correspondence concerning GC membership can be sent to
+								<a href="mailto:membership@cog7.org">membership@cog7.org</a>.
+							</p>
+
+						</div>
+					</div>
+
+				</div>
+			</section>
+
 			<!-- Volunteer -->
 			<section id="volunteer" class="gc-volunteer-section volunteer-visible">
 				<div class="gc-volunteer-inner">
 
 					<header class="gc-volunteer-header">
-						<p class="gc-volunteer-label">Volunteer</p>
+						<!--<p class="gc-volunteer-label">Volunteer</p>-->
 						<h2>Volunteer</h2>
 					</header>
 
@@ -1797,19 +1950,12 @@
 							<!-- Introduction -->
 							<div class="gc-volunteer-intro">
 
-								<h3>Serve at Convention</h3>
-
 								<p>
-									Volunteers make convention possible, and there are many areas in which to serve.
-									If you are interested in volunteering, please indicate your area(s) of interest
-									when you register.
-								</p>
-
-								<p>
-									If you have additional questions, you may email us at
-									<a href="mailto:conventioninfo@cog7.org">
-										conventioninfo@cog7.org
-									</a>.
+									Volunteers make convention possible, and there are many areas in which to serve. If you are
+									interested in volunteering, please indicate your area(s) of interest when you register. You will
+									be contacted by the team leader prior to convention for more detailed assignments. If you have
+									additional questions, you may email us at
+									<a href="mailto:conventioninfo@cog7.org">conventioninfo@cog7.org</a>.
 								</p>
 
 							</div>
@@ -1818,20 +1964,17 @@
 
 							<!-- Areas of Service -->
 							<div class="gc-volunteer-section-heading">
-								<h3>Areas of Service</h3>
-								<p>There are many ways you can help make convention possible.</p>
+								<h3>Areas of service include . . .</h3>
 							</div>
 
 							<div class="gc-volunteer-grid">
 
-								<!-- Young Adult Program -->
+								<!-- Young Adult Program (ages 18-25) -->
 								<div class="gc-volunteer-service-card">
-									<h4>Young Adult Program</h4>
+									<h4>Young Adult Program (ages 18-25)</h4>
 
 									<p>
-										Assist young adult (ages 18-25) activities in various ways,
-										including registration, cleanup, media/sound, photography,
-										setup/takedown, and prayer team.
+										Assist with young adult activities in various ways, including registration, cleanup, media/sound, photography, setup/takedown, and prayer team.
 									</p>
 								</div>
 
@@ -1840,9 +1983,7 @@
 									<h4>A/V Team</h4>
 
 									<p>
-										Load and unload equipment (Monday prior and Friday afternoon/Saturday
-										night after convention), assist in helping with tech needs of various
-										rooms, and serve as stage hands.
+										Load and unload equipment (Sunday/Monday prior and Friday afternoon/Saturday night after convention), assist in helping with tech needs of various rooms, and serve as stagehands.
 									</p>
 								</div>
 
@@ -1851,29 +1992,25 @@
 									<h4>Transcription</h4>
 
 									<p>
-										Quickly transcribe proposed edits for projection during business
-										sessions, and/or operate the projection computer.
+										Quickly transcribe proposed edits for projection during business sessions, and/or operate the projection computer.
 									</p>
 								</div>
 
-								<!-- Children's Program -->
+								<!-- Children's Program (ages 4-11) -->
 								<div class="gc-volunteer-service-card">
-									<h4>Children's Program</h4>
+									<h4>Children's Program (ages 4-11)</h4>
 
 									<p>
-										Be willing to smile, guide kids in their activities, and have fun.
-										Also help with setup, snack time, and small group activities.
+										Be willing to smile, guide kids in their activities, and have fun. Also help with setup, snack time, and small group activities.
 									</p>
 								</div>
 
-								<!-- Nursery -->
+								<!-- Nursery (ages 0-3) -->
 								<div class="gc-volunteer-service-card">
-									<h4>Nursery</h4>
+									<h4>Nursery (ages 0-3)</h4>
 
 									<p>
-										Child care for small children. If you plan to take advantage of this
-										service, we encourage you to volunteer in this area at least one
-										morning or afternoon.
+										Assist in childcare for small children during the morning and afternoon sessions. If you plan to take advantage of this service, we encourage you to volunteer in this area at least one morning or afternoon.
 									</p>
 								</div>
 
@@ -1886,36 +2023,30 @@
 									</p>
 								</div>
 
-								<!-- Safety and Usher Team -->
+								<!-- Usher/Safety -->
 								<div class="gc-volunteer-service-card">
-									<h4>Safety and Usher Team</h4>
+									<h4>Usher/Safety</h4>
 
 									<p>
-										The safety and usher team volunteers will assist in providing a safe
-										and orderly convention. They will direct attendees to meeting rooms,
-										serve as greeters, collect offerings, and coordinate with the
-										Convention Center security.
+										Assist in providing a safe and orderly convention. Assignments will include directing attendees to meeting rooms, serving as greeters, collecting offerings, and the like.
 									</p>
 								</div>
 
-								<!-- Voter Check-in Team -->
+								<!-- Voter Check-In Team -->
 								<div class="gc-volunteer-service-card">
-									<h4>Voter Check-in Team</h4>
+									<h4>Voter Check-In Team</h4>
 
 									<p>
-										Check in voters for business meetings, distribute and collect voting
-										devices, verify and count voters. Working laptop required.
+										Check in voters for business meetings, distribute and collect voting devices, verify and count voters. Working laptop required.
 									</p>
 								</div>
 
-								<!-- Youth Program -->
+								<!-- Youth Program (ages 12-18) -->
 								<div class="gc-volunteer-service-card">
-									<h4>Youth Program</h4>
+									<h4>Youth Program (ages 12-18)</h4>
 
 									<p>
-										Work at the registration desk, supervising fun activities, being a
-										helpful hand and watchful eye on our outing, and ministering to youth
-										through prayer and friendship.
+										Work at the registration desk, supervise fun activities, be a helpful hand and watchful eye on outings, and minister to youth through prayer and friendship.
 									</p>
 								</div>
 
@@ -1924,9 +2055,7 @@
 									<h4>Loading / Unloading Equipment</h4>
 
 									<p>
-										Unloading convention equipment and supplies Saturday night and Sunday
-										before convention. Packing up and loading equipment again on Saturday
-										night after convention.
+										Unloading convention equipment and supplies Saturday night and Sunday before convention. Packing up and loading equipment again on Saturday night after convention.
 									</p>
 								</div>
 
@@ -1935,23 +2064,29 @@
 									<h4>Medical Team</h4>
 
 									<p>
-										Assist and coordinate with the Salt Palace Convention Center paramedic
-										to provide first aid.
+										Be on call to assist in providing any necessary first aid.
 									</p>
 								</div>
 
-								<!-- Photographer -->
+								<!-- Photography -->
 								<div class="gc-volunteer-service-card">
-									<h4>Photographer</h4>
+									<h4>Photography</h4>
 
 									<p>
-										Take photos of workshops, worship services, programs, and more.
-										Volunteers must provide their own equipment.
+										Take photos of workshops, worship services, programs, and more. Volunteers must provide their own equipment.
+									</p>
+								</div>
+
+								<!-- Logistical Support -->
+								<div class="gc-volunteer-service-card">
+									<h4>Logistical Support</h4>
+
+									<p>
+										Assist with meal ticket collection, workshop support, general needs that arise.
 									</p>
 								</div>
 
 							</div>
-
 						</div>
 					</div>
 
@@ -1959,9 +2094,28 @@
 			</section>	
 
 
+		</main>
+
 		<!-- Footer -->
 			<footer id="footer">
 				<div class="container">
+					<p class="gc-footer-title">GC Convention 2027</p>
+					<nav class="gc-footer-nav" aria-label="Footer">
+						<a class="welcome-visible" href="#welcome">Welcome</a>
+						<a class="overview-visible" href="#overview">Overview</a>
+						<a class="testimonies-visible" href="#testimonies">Testimonies</a>
+						<a class="register-visible" href="#register">Register</a>
+						<a class="lodging-visible" href="#lodging">Lodging</a>
+						<a class="meals-visible" href="#meals">Meals</a>
+						<a class="excursions-visible" href="#excursions">Excursions</a>
+						<a class="speakers-visible" href="#speakers">Speakers</a>
+						<a class="workshops-visible" href="#workshops">Workshops</a>
+						<a class="transportation-visible" href="#transportation">Transportation</a>
+						<a class="business-visible" href="#business">Business</a>
+						<a class="volunteer-visible" href="#volunteer">Volunteer</a>
+						<a class="attractions-visible" href="#attractions">Attractions</a>
+						<a class="gc-lang-link gc-footer-lang" href="es/index.html" hreflang="es" lang="es">Español</a>
+					</nav>
 					<ul class="icons footerIcons-visible">
 						<li><a href="#" class="icon fa-twitter"><span class="label">Twitter</span></a></li>
 						<li><a href="#" class="icon fa-facebook"><span class="label">Facebook</span></a></li>
@@ -1974,12 +2128,17 @@
 				</div>
 			</footer>
 
+			<!-- Back to top -->
+			<a href="#top" class="gc-back-to-top" aria-label="Back to top"></a>
+
 		<!-- Scripts -->
 			<script src="assets/js/jquery.min.js"></script>
 			<script src="assets/js/jquery.scrollex.min.js"></script>
 			<script src="assets/js/skel.min.js"></script>
 			<script src="assets/js/util.js"></script>
 			<script src="assets/js/main.js"></script>
+			<script src="assets/js/lang.js"></script>
+			<script src="assets/js/site.js"></script>
 
 	</body>
 </html>
