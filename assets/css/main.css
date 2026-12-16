@@ -6022,9 +6022,13 @@ section[id] {
    Registration Tips
    ========================================================= */
 
-.gc-register-tips {
-	max-width: 800px;
-	margin: 0 auto;
+.gc-register-tips {
+	max-width: 800px;
+	margin: 2.25rem auto 0;
+	padding: 1.75rem 2rem;
+	background: #fbfaff;
+	border: 1px solid #ebe7f3;
+	border-radius: 10px;
 }
 
 .gc-register-tips h3 {
@@ -6038,14 +6042,9 @@ section[id] {
 
 .gc-register-tip {
 	display: flex;
-	align-items: flex-start;
+	align-items: center;
 	gap: 1rem;
-	padding: 1rem 0;
-	border-bottom: 1px solid #ebe7f3;
-}
-
-.gc-register-tip:last-child {
-	border-bottom: 0;
+	padding: 0.45rem 0;
 }
 
 .gc-register-tip-number {
@@ -6072,9 +6071,9 @@ section[id] {
 
 .gc-register-tip p {
 	margin: 0;
-	font-size: 0.8rem;
+	font-size: 0.92rem;
 	line-height: 1.65;
-	color: #77718f;
+	color: #555555;
 }
 
 
@@ -6085,7 +6084,8 @@ section[id] {
 .gc-register-refund {
 	position: relative;
 	display: flex;
-	margin-top: 2rem;
+	max-width: 800px;
+	margin: 2rem auto 0;
 	padding: 1.25rem 1.5rem;
 	background: #f7f5fa;
 	border: 1px solid #ebe7f3;
@@ -6112,7 +6112,7 @@ section[id] {
 
 .gc-register-refund p {
 	margin: 0;
-	font-size: 0.78rem;
+	font-size: 0.92rem;
 	line-height: 1.6;
 	color: #77718f;
 }
@@ -11099,4 +11099,68 @@ main > section.gc-band-gray {
 #menu .gc-lang-drop-menu a.gc-lang-link:not(.is-active):focus-visible,
 #menu .gc-lang-drop-menu a.gc-lang-link:not(.is-active):active {
 	background: rgba(76, 59, 147, 0.07);
+}
+
+.gc-register-tip-list {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+
+.gc-register-tip-list li {
+	position: relative;
+	margin: 0 0 0.6rem 0;
+	padding-left: 1.25rem;
+	font-size: 0.92rem;
+	line-height: 1.7;
+	color: #555555;
+}
+
+.gc-register-tip-list li:last-child {
+	margin-bottom: 0;
+}
+
+.gc-register-tip-list li::before {
+	content: "";
+	position: absolute;
+	top: 0.7em;
+	left: 0;
+	width: 6px;
+	height: 6px;
+	border-radius: 50%;
+	background: #DAA628;
+}
+
+.gc-register-refund-link {
+	margin: 1.5rem 0 0;
+	font-size: 0.92rem;
+}
+
+.gc-register-refund-link a {
+	color: #51369a;
+	font-weight: 600;
+	text-decoration: none;
+	border-bottom: 1px solid rgba(81, 54, 154, 0.35);
+}
+
+.gc-register-refund-link a:hover,
+.gc-register-refund-link a:focus {
+	color: #3e2978;
+	border-bottom-color: #3e2978;
+}
+
+@media screen and (min-width: 1201px) and (max-width: 1480px) {
+	html[lang="es"] #header .desktop-links {
+		display: none;
+	}
+	html[lang="es"] #header .gc-lang {
+		display: none !important;
+	}
+	html[lang="es"] #header .mobile-menu-toggle {
+		display: inline-flex !important;
+		align-items: center;
+		justify-content: flex-end;
+		margin-left: auto !important;
+		padding: 0;
+	}
 }
