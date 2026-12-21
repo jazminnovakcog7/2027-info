@@ -11164,3 +11164,9 @@ main > section.gc-band-gray {
 		padding: 0;
 	}
 }
+
+.gc-meals-content > .gc-register-refund-link,
+.gc-lodging-content > .gc-register-refund-link {
+	text-align: center;
+	margin-top: 1rem;
+}
