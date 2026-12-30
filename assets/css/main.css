@@ -11345,3 +11345,26 @@ main > section.gc-band-gray {
 		padding: 1.25rem 1.25rem 1.5rem;
 	}
 }
+
+@media screen and (min-width: 1481px) and (max-width: 1540px), screen and (min-width: 1681px) and (max-width: 1800px) {
+	html[lang="es"] #header .desktop-links {
+		display: none;
+	}
+	html[lang="es"] #header .gc-lang {
+		display: none !important;
+	}
+	html[lang="es"] #header .mobile-menu-toggle {
+		display: inline-flex !important;
+		align-items: center;
+		justify-content: flex-end;
+		margin-left: auto !important;
+		padding: 0;
+	}
+}
+
+@media screen and (max-width: 736px) {
+	html[lang="es"] #header > .logo a span.gc-logo-text {
+		font-size: 0.64rem;
+		letter-spacing: 0.02em;
+	}
+}
