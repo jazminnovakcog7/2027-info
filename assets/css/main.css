@@ -1635,7 +1635,7 @@
 
 	body, input, select, textarea {
 		font-family: "Poppins", sans-serif;
-		font-weight: 300;
+		font-weight: 400;
 		font-size: 1rem;
 		line-height: 1.65;
 	}
@@ -11366,5 +11366,310 @@ main > section.gc-band-gray {
 	html[lang="es"] #header > .logo a span.gc-logo-text {
 		font-size: 0.64rem;
 		letter-spacing: 0.02em;
+	}
+}
+
+.gc-meal-title {
+	margin: 0 0 1.5rem;
+	text-align: center;
+	color: #4C3B93;
+	font-size: 1.05rem;
+	letter-spacing: 0.12em;
+	font-weight: 600;
+}
+
+.gc-meal-intro {
+	text-align: left;
+	padding: 1.25rem 1.4rem;
+	background: #faf9fd;
+	border: 1px solid #ebe7f3;
+	border-radius: 10px;
+}
+
+.gc-meal-intro p {
+	margin: 0 0 0.75rem;
+	font-size: 0.95rem;
+	line-height: 1.7;
+	color: #555555;
+}
+
+.gc-meal-dots {
+	list-style: none;
+	margin: 0.4rem 0 0;
+	padding: 0;
+	text-align: left;
+}
+
+.gc-meal-dots li {
+	position: relative;
+	padding-left: 1.15rem;
+	margin: 0 0 0.45rem;
+	font-size: 0.92rem;
+	line-height: 1.6;
+	color: #555555;
+}
+
+.gc-meal-dots li::before {
+	content: "";
+	position: absolute;
+	left: 0;
+	top: 0.65em;
+	width: 6px;
+	height: 6px;
+	border-radius: 50%;
+	background: #DAA628;
+}
+
+.gc-meal-group-title {
+	margin-top: 2rem;
+	text-align: left;
+}
+
+.gc-meal-cards {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 1rem;
+	text-align: left;
+}
+
+.gc-meal-note {
+	margin: 0.6rem 0 0;
+	font-size: 0.85rem;
+	line-height: 1.6;
+	color: #666666;
+	text-align: left;
+}
+
+.gc-meal-menus {
+	margin: 1.75rem 0 0;
+	text-align: center;
+	color: #4C3B93;
+}
+
+.gc-meal-extra {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 1.25rem;
+	margin-top: 1.75rem;
+	text-align: left;
+}
+
+.gc-meal-extra .gc-overview-item {
+	align-items: flex-start;
+}
+
+.gc-meal-extra .gc-overview-icon svg {
+	display: block;
+}
+
+.gc-meal-extra .gc-overview-item-content span {
+	font-size: 0.9rem;
+	line-height: 1.6;
+	color: #555555;
+}
+
+.gc-meal-extra .gc-meal-dots li {
+	font-size: 0.88rem;
+}
+
+.gc-meal-intro .gc-meal-dots {
+	padding-left: 1.75rem;
+}
+
+@media screen and (max-width: 736px) {
+	.gc-meal-cards,
+	.gc-meal-extra {
+		grid-template-columns: minmax(0, 1fr);
+	}
+
+	.gc-meal-intro {
+		padding: 1.1rem 1.1rem;
+	}
+
+	.gc-meal-intro .gc-meal-dots {
+		padding-left: 1rem;
+	}
+}
+
+.gc-meal-table-wrap {
+	background: #ffffff;
+	border: 1px solid #ebe7f3;
+	border-radius: 10px;
+	box-shadow: 0 6px 18px rgba(76, 59, 147, 0.06);
+	overflow: hidden;
+}
+
+.gc-meal-table {
+	width: 100%;
+	margin: 0;
+	border-collapse: collapse;
+	border: 0;
+	background: transparent;
+}
+
+.gc-meal-table th,
+.gc-meal-table td {
+	padding: 0.85rem 1.25rem;
+	border: 0;
+	text-align: left;
+	vertical-align: middle;
+	background: transparent;
+}
+
+.gc-meal-table thead tr {
+	background: #f4f1fa;
+	border: 0;
+}
+
+.gc-meal-table th {
+	font-size: 0.72rem;
+	letter-spacing: 0.12em;
+	text-transform: uppercase;
+	color: #4C3B93;
+	font-weight: 600;
+}
+
+.gc-meal-table tbody tr {
+	border: 0;
+	border-top: 1px solid #f0edf6;
+	background: transparent;
+}
+
+.gc-meal-table tbody tr:nth-child(2n + 1) {
+	background: transparent;
+}
+
+.gc-meal-table td {
+	font-size: 0.95rem;
+	color: #2f2a44;
+	font-weight: 600;
+}
+
+.gc-meal-table th:last-child,
+.gc-meal-table td:last-child {
+	width: 5rem;
+	text-align: right;
+	white-space: nowrap;
+}
+
+.gc-meal-table td:last-child {
+	font-size: 1.15rem;
+	font-weight: 700;
+	color: #4C3B93;
+}
+
+@media screen and (max-width: 736px) {
+	.gc-meal-table th,
+	.gc-meal-table td {
+		padding: 0.8rem 1rem;
+	}
+
+	.gc-meal-table th:last-child,
+	.gc-meal-table td:last-child {
+		width: 4.5rem;
+	}
+}
+
+.gc-meal-table-sabbath {
+	table-layout: fixed;
+}
+
+.gc-meal-table-sabbath th:first-child {
+	width: 30%;
+}
+
+.gc-meal-table-sabbath th:nth-child(2) {
+	width: 30%;
+}
+
+.gc-meal-table-sabbath th,
+.gc-meal-table-sabbath td {
+	padding-left: 0.9rem;
+	padding-right: 0.9rem;
+}
+
+.gc-meal-table-sabbath th:first-child,
+.gc-meal-table-sabbath td:first-child {
+	padding-left: 1.25rem;
+}
+
+.gc-meal-table-sabbath th:last-child,
+.gc-meal-table-sabbath td:last-child {
+	padding-right: 1.25rem;
+}
+
+.gc-meal-table-sabbath th:not(:first-child),
+.gc-meal-table-sabbath td:not(:first-child) {
+	width: auto;
+	text-align: right;
+}
+
+.gc-meal-table-sabbath th {
+	line-height: 1.5;
+	vertical-align: bottom;
+}
+
+.gc-meal-table-sabbath th:last-child {
+	white-space: normal;
+}
+
+.gc-meal-table-sabbath th span {
+	display: block;
+	font-weight: 500;
+	letter-spacing: 0.08em;
+}
+
+.gc-meal-table-sabbath td:not(:first-child) {
+	font-size: 1.15rem;
+	font-weight: 700;
+	color: #4C3B93;
+	white-space: nowrap;
+}
+
+@media screen and (max-width: 736px) {
+	.gc-meal-table-sabbath th,
+	.gc-meal-table-sabbath td {
+		padding-left: 0.6rem;
+		padding-right: 0.6rem;
+	}
+
+	.gc-meal-table-sabbath th:first-child,
+	.gc-meal-table-sabbath td:first-child {
+		padding-left: 1rem;
+	}
+
+	.gc-meal-table-sabbath th:last-child,
+	.gc-meal-table-sabbath td:last-child {
+		width: auto;
+		padding-right: 1rem;
+	}
+}
+
+.gc-meal-split {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 1.5rem;
+	text-align: left;
+}
+
+.gc-meal-split .gc-meal-table-sabbath th:first-child {
+	width: 26%;
+}
+
+.gc-meal-split .gc-meal-table-sabbath th:nth-child(2) {
+	width: 32%;
+}
+
+@media screen and (min-width: 981px) {
+	.gc-meal-split .gc-meal-table th {
+		height: 5rem;
+		vertical-align: middle;
+	}
+}
+
+@media screen and (max-width: 980px) {
+	.gc-meal-split {
+		grid-template-columns: minmax(0, 1fr);
+		gap: 0;
 	}
 }
