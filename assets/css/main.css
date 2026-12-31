@@ -5973,8 +5973,8 @@ section[id] {
 }
 
 .gc-register-provider {
-	font-size: 0.75rem !important;
-	color: #88828f !important;
+	font-size: 0.95rem !important;
+	color: #555555 !important;
 }
 
 .gc-register-button {
@@ -9062,9 +9062,6 @@ html[lang="es"] .conferenceResources-visible { display: none !important; }
 html[lang="en"] .price-visible { display: none !important; }
 html[lang="es"] .price-visible { display: none !important; }
 
-/* ---- Register details (RegFox button, steps, refund note: placeholder text for now) ---- */
-html[lang="en"] .register-details-visible { display: none !important; }
-html[lang="es"] .register-details-visible { display: none !important; }
 
 /* ---- Lodging details (hotel cards, facility fee, notice: placeholder text for now) ---- */
 html[lang="en"] .lodging-details-visible { display: none !important; }
@@ -11671,5 +11668,21 @@ main > section.gc-band-gray {
 	.gc-meal-split {
 		grid-template-columns: minmax(0, 1fr);
 		gap: 0;
+	}
+}
+
+.gc-register-intro .gc-register-intro-title {
+	margin: 0 0 0.5rem;
+	color: #4C3B93;
+	font-size: 1.25rem;
+	font-weight: 600;
+	line-height: 1.4;
+	letter-spacing: 0;
+	text-transform: none;
+}
+
+@media screen and (max-width: 736px) {
+	.gc-register-intro .gc-register-intro-title {
+		font-size: 1.1rem;
 	}
 }
